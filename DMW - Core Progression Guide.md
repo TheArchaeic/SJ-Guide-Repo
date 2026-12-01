@@ -831,6 +831,15 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
 	- **Recommended Deck:** Celestfracture [SK]/Praelium Divinus [AA]/'Brick Wall/Aegis of the Divide' [TA]
 	- The first of the 6 Spiral Mountain dungeons.
+ 	- You will need a total of **380 Marine Dragon Cores** to fully upgrade all Spiral-related gear:
+  		- 10 for KeyRing Lv.2
+    	- 20 for KeyRing Lv.3
+  		- 100 for Ring of the Marine Dragon
+    	- 100 for Necklace of the Wooden Puppet
+     	- 25 for Earring of the Metallic Beast
+      	- 25 for Bracelet of the Cruel Clown
+      	- 50 for Void Digivice
+      	- 50 for Void DigiAura 
 	- You can craft passes for MDG by using 200 Marine Essence at the WarGreymon NPC at the Forest of the Beginning. Marine Essence is dropped by any mob on the Forest of the Beginning map of Spiral Mountain.
 - [Front Yard of Marionette Mansion](https://digitalmastersworld.wiki.gg/wiki/Front_Yard_of_Marionette_Mansion) (PDG)
 	- **Recommended Gear:** Ring of the Marine Dragon + Fanglongmon's Ultimate Ancient Gear [Journey] + Ultimate : Yggdrasil Bracelet [Journey] + Complete Tamer's Goggles + KeyRing Lv.3
@@ -838,6 +847,14 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
 	- **Recommended Deck:** Latent Power [SK]/'Corrupted Power/Corrupted Power V2/Knights of the Crimson Path' [AA]/'Defensive Order/Aegis Vortex' [TA]
 	- The second of the 6 Spiral Mountain dungeons.
+ 	- You will need a total of **280 Wooden Puppet Cores** to fully upgrade all Spiral-related gear:
+  		- 10 for KeyRing Lv.4
+    	- 20 for KeyRing Lv.5
+    	- 100 for Necklace of the Wooden Puppet
+     	- 25 for Earring of the Metallic Beast
+      	- 25 for Bracelet of the Cruel Clown
+      	- 50 for Void Digivice
+      	- 50 for Void DigiAura 
 	- You can craft passes for PDG by using 200 Floras Essence at the Hikari NPC at the Forest of the Marionette. Floras Essence is dropped by any mob on the Forest of the Marionette map of Spiral Mountain.
 - [Back of the Empire](https://digitalmastersworld.wiki.gg/wiki/Back_of_the_Empire) (Mugen DG)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Fanglongmon's Ultimate Ancient Earring [Journey] + Ultimate : Yggdrasil Bracelet [Journey] + Complete Tamer's Goggles + KeyRing Lv.5
@@ -845,6 +862,13 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
 	- **Recommended Deck:** Latent Power [SK]/'Corrupted Power/Corrupted Power V2/Knights of the Crimson Path' [AA]/'The Sovereign Bulwark' [TA]
 	- The third of the 6 Spiral Mountain dungeons.
+ 	- You will need of a total of **255 Metallic Beast Cores** to fully upgrade all Spiral-related gear:
+  		- 10 for KeyRing Lv.6
+    	- 20 for KeyRing Lv.7
+     	- 100 for Earring of the Metallic Beast
+      	- 25 for Bracelet of the Cruel Clown
+      	- 50 for Void Digivice
+      	- 50 for Void DigiAura 
 	- You can craft passes for Mugen DG by using 200 Metal Essence at the Andromon NPC at the Underground City. Metal Essence is dropped by any mob on the Metal Empire and Underground City maps of Spiral Mountain.
 - [Stage of Clown](https://digitalmastersworld.wiki.gg/wiki/Stage_of_Clown) (Pied DG)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Ultimate : Yggdrasil Bracelet [Journey] + Complete Tamer's Goggles + KeyRing Lv.7
@@ -852,6 +876,12 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
 	- **Recommended Deck:** 'Royal Knights X/Demon Lord X' [SK]/'Power of Darkness/Strong Bonds/Order of the Crimson Nexus' [AA]/'TSB: Abyss/Dragon Scale' [TA]
     - The fourth of the 6 Spiral Mountain dungeons.
+ 	- You will need of a total of **230 Cruel Clown Cores** to fully upgrade all Spiral-related gear:
+  		- 10 for KeyRing Lv.8
+    	- 20 for KeyRing Lv.9
+     	- 100 for Bracelet of the Cruel Clown
+      	- 50 for Void Digivice
+      	- 50 for Void DigiAura 
     - You can craft passes for Pied DG by using 200 Nightmare Essence at the Angewomon NPC at the Top of a Nightmare map. Nightmare Essence is dropped by any mob on the Top of a Nightmare map of Spiral Mountain.
  - [Odaiba Park](https://digitalmastersworld.wiki.gg/wiki/Odaiba_Park)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.7
@@ -868,7 +898,15 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
 	- **Recommended Deck:** 'Royal Knights X/Demon Lord X' [SK]/'Power of Darkness/Strong Bonds/Order of the Crimson Nexus' [AA]/'TSB: Crown' [TA]
     - The fifth of the 6 Spiral Mountain dungeons.
-    - It requires no passes. 
+    - Unlike other dungeons in the game, it requires no passes. Instead, upon reaching the 'Void Space' map and clearing the quest "With Everyone", you unlock a new Weekly Quest on your Digivice that gives you "DNA of Absolute Darkness". Upon clear of the dungeon, you obtain a "Sealed Box of Nothingness". At the Taichi NPC at DATS Center, you can combine the "DNA of Absolute Darkness" with the "Sealed Box of Nothingness" to create the "Unsealed Box of Absolute Nothingness", which is the true reward box for the Apocalymon dungeon.
+		- There is also a weekly quest called "Power of Darkness" that requires 7 Apocalymon kills. Upon doing so, you receive 7 free "Unsealed Box of Absolute Nothingness"
+ 	- You will need of a total of **730 Cores of Nothingness** to fully upgrade all Spiral-related gear:
+  		- 30 for KeyRing Lv.10
+     	- 600 for 4 Void Crystals
+      		- 150 per Void Crystal to "corrupt" your Ring of the Marine Dragon, Necklace of the Wooden Puppet, Earring of the Metallic Beast, and Bracelet of the Cruel Clown
+      	- 50 for Void Digivice
+      	- 50 for Void DigiAura
+	- **Notice:** Corrupted Gear starts at 100% Digitary Power and reaches a maximum of 130% Digitary Power. This amount can only increase from two types of items: Dark Power Stones and Void Power Stones. Both Power Stones can drop from the "Unsealed Box of Absolute Nothingness", while Dark Power Stones have a rare chance of dropping from the earlier Spiral dungeons.
 - [Fanglongmon Dungeon (Hard)](https://digitalmastersworld.wiki.gg/Fanglongmon_Dungeon_(Hard)) (FDGH)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Corrupted Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.10
 	- **Recommended Digivice:** Void Digivice
