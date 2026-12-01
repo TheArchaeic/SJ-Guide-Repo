@@ -744,16 +744,17 @@ As a general notice, by this point in your progression, you should start working
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Any [Tank]
 	- **Recommended Deck:** Ouroboros [SK]/Judicium Noctis [AA]/'Brick Wall/Aegis of the Divide' [TA]
 	- Colo EX is the hardest difficulty of Colo currently out and gives the most points as well. Talk to Examon X to start the EX difficulty.
-	- EX is only 6 rounds, which are Rounds 10 to 15 of Colo Hero but more difficult. A tank is absolutely a requirement. Unlike Hero, each boss has a field effect active during their battle, with the field effects of Examon X and Ordinemon being stronger than in Hero.
+	- EX is similar to Colo Hero but more difficult. A tank is absolutely a requirement. Unlike Hero, each boss has a field effect active during their battle, with the field effects of Examon X and Ordinemon being stronger than in Hero.
     	- Millenniummon Field Effect: Dark Dimension - 5% Increase of Damage Taken
     	- Susanoomon Field Effect: Gods Presence - 10% Speed Decrease
     	- Rafflesimon Field Effect: Fascination - Permanent DoT (200 HP per second)
     	- Alphamon Ouryuken X Field Effect: Alpha inForce - 10% Defense decrease
     	- Examon X Field Effect: Dragonic Force - Permanent DoT (400 HP per second)
     	- Ordinemon Field Effect: Apocalypse - 50% Block decrease
-	- There are no mechanic differences, excluding Milleniummon who gains a new 50% mechanic.
+	- There are a few mechanic differences.
     	- At 50%, Millenniummon spawns two Ebemon mobs. Defeat the Ebemon quickly or your team will be instantly wiped.
         	- Sometimes the Ebemon fail to spawn. If that occurs, continue attacking Millenniummon.
+		- Susanoomon can use a giant split circle on one of the DPS.
 
 - Royal Base [[Hard]](https://digitalmastersworld.wiki.gg/wiki/Royal_Base_Hard) (RBH)
 	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet + Tamer's Goggles
@@ -777,7 +778,7 @@ As a general notice, by this point in your progression, you should start working
             	- DPS Check
         - Jesmon X - Note-Worthy Mechanics:
       		- @ 90% - Summons Portals (50s CD) "Portal Incoming"
-    			- The Portals have extremely high Damage Reduction and require Damage Over Time (DoT) damage to kill them, such as Lilithmon X's F1 effect or Megidramon X's F1 effect. Final Damage buffs such as UlforceVeedramon Future Mode's F2 effect or BlackShoutmon X7's F1 effect also work as the added Final Damage bypasses Damage Reduction.
+    			- The Portals have extremely high Damage Reduction and require Damage Over Time (DoT) damage to kill them, such as Lilithmon X's F1 effect or Megidramon X's F1 effect. Final Damage buffs such as UlforceVeedramon Future Mode's F2 effect also work as the added Final Damage bypasses Damage Reduction.
          	- @ 10% - Standard DPS Check
         - Gankoomon X - Note-Worthy Mechanics:
           	- @ 50% - 50% Attack Buff
@@ -812,7 +813,7 @@ As a general notice, by this point in your progression, you should start working
 				- 70k Damage to the whole party
 			- @ 50% - Green Circle
 				- AoA spawns 4 green circles on the ground. Stand inside one or get killed once the skill fully casts.
-				- Ensure you do not make an attempt to skip the Green Circle. If you do
+				- Ensure you do not make an attempt to skip the Green Circle. If you do end up skipping the green circle, AoA will wipe the party once the Tank Check occurs.
 			- @ 30% - Stack -> Split -> Stack
 			- @ 25% - Drops Poisons on 2 random players
 			- @ 10% - Tank Check
