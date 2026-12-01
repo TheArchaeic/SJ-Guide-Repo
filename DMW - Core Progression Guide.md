@@ -736,6 +736,8 @@ As a general notice, by this point in your progression, you should start working
 
 </details>
 
+### Post-Clothing/Second Tier-Digivice Tasks
+
 - Run [Digimon Arena Extreme Mode](https://digitalmastersworld.wiki.gg/wiki/Digimon_Arena#Round_Rewards_Colosseum_Hero_Mode/Extreme_Mode) (Colo EX)
 	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet + Tamer's Goggles
 	- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
