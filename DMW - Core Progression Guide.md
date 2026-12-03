@@ -63,7 +63,7 @@ Inside your Starter Package should be:
 - The SS+ Evolution Item
 - The SSS Evolution Item
 - 15 Mega Reinforced DigiClone Set Boxes [Savers] (Wait, what are DigiClones?)
-	- If you have never played DMO, [this page](https://digitalmastersworld.wiki.gg/wiki/DigiClone) will explain the process much better than I can. But in short, it's a way to permanently increase your digimon's stats and is required for them to hit their full potential. There are 4 types of digiclones:
+	- If you have never played DMO, [this page](https://wiki.digitalmasters.world/wiki/index.php/DigiClone) will explain the process much better than I can. But in short, it's a way to permanently increase your digimon's stats and is required for them to hit their full potential. There are 4 types of digiclones:
 		- Normal - They have a chance to fail and aren't guaranteed to enhance by the maximum stat
 		- Reinforced - They have a chance to fail, but if they succeed, guarantee max stat.
 		- Mega - They cannot fail but do not guarantee max stat increase
@@ -72,7 +72,7 @@ Inside your Starter Package should be:
 - 1 Growth Fruit[Savers]
 	- Growth Fruits automatically re-size the Digimon they're used on to 125%. The Digimon Size % determines the base stats of the digimon. For example, at 90% size, they have 90% of their base stats. While Starter Digimon normally cannot be re-sized, this special growth fruit can modify their size, giving them access to the Transcendence mechanic.
 - 2 Mid Class Transcendence Chips for your particular Starter (Wait a minute, what's Transcendence?)
-	- If you didn't take the time to read the Transcendence page linked in the DigiClone page, you should take the time to [read it now](https://digitalmastersworld.wiki.gg/wiki/Transcendence_System) as it does a much better explanation than I can. You shouldn't worry about this for now, as you likely don't have enough money for this.
+	- If you didn't take the time to read the Transcendence page linked in the DigiClone page, you should take the time to [read it now](https://wiki.digitalmasters.world/wiki/index.php/Transcendence_System) as it does a much better explanation than I can. You shouldn't worry about this for now, as you likely don't have enough money for this.
 - 2 Level 5 Raremon Digi-Eggs
 	- I highly recommend waiting to attempt to hatch these as you probably don't have any Devil hatch data.
 - 500 Fruit of Homeostasis[Savers]
@@ -128,7 +128,7 @@ Instead of continuing the questline, first you should head to DATS Center. You c
 
 ## Pre-Early Game: Questing
 
-Now that you've completed the above, feel free to return to DMW Village via the phonebooths. However, before you move on, there is one more thing to mention: [**Attribute Advantage**](https://digitalmastersworld.wiki.gg/wiki/Digimon_Attributes) and [**Elemental Advantage**](https://digitalmastersworld.wiki.gg/wiki/Elemental_Attributes)
+Now that you've completed the above, feel free to return to DMW Village via the phonebooths. However, before you move on, there is one more thing to mention: [**Attribute Advantage**](https://wiki.digitalmasters.world/wiki/index.php/Digimon_Attributes) and [**Elemental Advantage**](https://wiki.digitalmasters.world/wiki/index.php/Elemental_Attributes)
 - Similar to Pokemon, Digimon has an Advantage-Disadvantage chart.
 	- Vaccines (VA) cure a Virus (Vi) ; VA beats Vi
 	- Viruses (Vi) infect and corrupt Data (DA); Vi beats DA
@@ -146,7 +146,7 @@ Now that you've completed the above, feel free to return to DMW Village via the 
 		- For quick DA leveling, go to Director Hashima NPC in DMW Village and buy 1250 DigiEggs and return them for a full bar of the Attribute *or* Element EXP. For the other attributes, kill the Digimon in DMW Village as they provide very high amounts of Attribute/Element EXP. You will know you've maxed them out when the icons have a green circle around them.
 - Make sure to fill out your Journey digimon and Starter digimon's attributes and elements, so you will not miss out on any damage during your questing.
 
-Now that you've done all that, you're finally prepared to continue into the next phase: Questing. Go ahead and complete Elecmon's quest. This will transport you to the Village of the Beginning, the first map of the File Island Area. As you should be tamer level 70, you should also have a few quests from your Digivice. You can access those quests by clicking the Exclamation Mark on the bottom right of the screen. Accept the "Miki's Summons" quest and "Commander's Urgent Summon" quest. These are the quests that'll lead you into the other two areas you should focus on: The Snowstorm Village of the Glacier Area and the Digimon Maze of Western Area, respectively. As you are questing, you are **not required** to do every quest on every map. For the quickest experience, you should focus on the main quests and high experience quests. If you do not have any main quests to continue with, you should start doing sub quests and daily quests at the *most recent* NPC, which should hopefully unlock the next main quest. As you complete the different area questlines, the PawnChessmon W NPC at DATS should have Area Completion quests that give you rewards which you can view [here](https://digitalmastersworld.wiki.gg/wiki/PawnChessmon_W_(Quest_Rewards)).
+Now that you've done all that, you're finally prepared to continue into the next phase: Questing. Go ahead and complete Elecmon's quest. This will transport you to the Village of the Beginning, the first map of the File Island Area. As you should be tamer level 70, you should also have a few quests from your Digivice. You can access those quests by clicking the Exclamation Mark on the bottom right of the screen. Accept the "Miki's Summons" quest and "Commander's Urgent Summon" quest. These are the quests that'll lead you into the other two areas you should focus on: The Snowstorm Village of the Glacier Area and the Digimon Maze of Western Area, respectively. As you are questing, you are **not required** to do every quest on every map. For the quickest experience, you should focus on the main quests and high experience quests. If you do not have any main quests to continue with, you should start doing sub quests and daily quests at the *most recent* NPC, which should hopefully unlock the next main quest. As you complete the different area questlines, the PawnChessmon W NPC at DATS should have Area Completion quests that give you rewards which you can view [here](https://wiki.digitalmasters.world/wiki/index.php/PawnChessmon_W_(Quest_Rewards)).
 
 Several things to make note of as you're questing:
 - Do not worry about balancing the experience between your starter and your journey digimon, focus on your starter first until they hit max level (120). Then swap and do the same with your journey digimon.
@@ -163,7 +163,7 @@ Several things to make note of as you're questing:
 	- As you quest, you should come across many DigiEggs, some of which are needed for your class's decks. Don't be afraid to farm some eggs and their hatch data.
 		- Hatch data can be obtained by scanning DigiEggs that have a description of 'RANK 1/DATA' or as a direct drop on certain maps.
 	- Do not feel compelled to try and hatch every digimon for your decks at 5/5. Instead, focus on digimon with SSS and/or SSS+ evolutions to be 5/5. For the rest, it is sufficient to hatch them at 3/5.
-		- Even if a Digimon later gets a SSS or SSS+ evolution, it is entirely possible to fix their hatch level using the "Data Fixer - Hatch Level" to upgrade them to 5/5 or swap their size data with a newly hatched 5/5 using the [DATA Exchange System](https://digitalmastersworld.wiki.gg/wiki/Data_Exchange), which will swap their hatch level as well (Ex. A 115% 4/5 with 40 clones invested [Original] swaps its size with a 122% 5/5 with no clones invested [Copy]. The original digimon is now a 122% 5/5 with 40 clones invested while the copy is now a 115% 4/5 with no clones invested.)
+		- Even if a Digimon later gets a SSS or SSS+ evolution, it is entirely possible to fix their hatch level using the "Data Fixer - Hatch Level" to upgrade them to 5/5 or swap their size data with a newly hatched 5/5 using the [DATA Exchange System](https://wiki.digitalmasters.world/wiki/index.php/Data_Exchange), which will swap their hatch level as well (Ex. A 115% 4/5 with 40 clones invested [Original] swaps its size with a 122% 5/5 with no clones invested [Copy]. The original digimon is now a 122% 5/5 with 40 clones invested while the copy is now a 115% 4/5 with no clones invested.)
 
 While you can continue with any of the 3 questlines, here is a recommended order:
 - Continue with the File Island Questline that Elecmon teleports you to start at the Village of the Beginning. These quests give generally high experience that'll push your starter digimon to 90+ quite easily. Hold off on progressing to Server Continent, for now.
@@ -184,18 +184,18 @@ While you can continue with any of the 3 questlines, here is a recommended order
 	- Unlike DMO, DMW has multiple free ways of obtaining books. You can get pre-made books from the Spirit Boxes that drop from the Susanoomon Raid. You can also craft them by getting a Page of Knowledge 1, 2 and 3 then, bringing the pages to the Digitamamon NPC at DATS.
 	- If you're still paying attention to the Novice Questline, you should be able to complete Koromon's Challenge - 4 and push onwards right up to Greymon's Challenge - 1.
 
-If you've been keeping up with the seals for your class and saving up your money, you should have 5T for Transcendence. If not, skip ahead to the [money making section](#pre-early-game-money-making-) then come back here. Hatch the 2 5/5 Raremon DigiEggs from way earlier (Thankfully, you don't need any hatch data for it). Transcend your starter digimon then head back to Richard Sampson and clone their HP. Transcend your starter digimon then head back to Richard Sampson and clone their HP, making them entirely content-ready. For your journey Digimon, you can either buy the required Mid Class Dragon (for IcyMagnamon X/LordKnightmon X)/Rock (Craniamon X) Transcendence ConvertChips from other players or the Cash Shop, or you can farm Low Class ConvertChips from the Crown class Mid Data craft at [Nanomon](https://digitalmastersworld.wiki.gg/wiki/Nanomon_(Item_Craft)#Transcendence_ConvertChip) at DATS or various dungeons in the game.
+If you've been keeping up with the seals for your class and saving up your money, you should have 5T for Transcendence. If not, skip ahead to the [money making section](#pre-early-game-money-making-) then come back here. Hatch the 2 5/5 Raremon DigiEggs from way earlier (Thankfully, you don't need any hatch data for it). Transcend your starter digimon then head back to Richard Sampson and clone their HP. Transcend your starter digimon then head back to Richard Sampson and clone their HP, making them entirely content-ready. For your journey Digimon, you can either buy the required Mid Class Dragon (for IcyMagnamon X/LordKnightmon X)/Rock (Craniamon X) Transcendence ConvertChips from other players or the Cash Shop, or you can farm Low Class ConvertChips from the Crown class Mid Data craft at [Nanomon](https://wiki.digitalmasters.world/wiki/index.php/Nanomon_(Item_Craft)#Transcendence_ConvertChip) at DATS or various dungeons in the game.
 
 At this point in time you now have 2 options:
 - You can continue questing as you still have several questlines to begin and complete:
 	- "A call" - This quest appears on your digivice when your digimon is level 100+. This will take you to Shinjuku which provides a lot of high experience quests, which is perfect for getting the second starter digimon boosted to Level 120. After finishing the Shinjuku Area, you can start the Digital Area questline.
-		- With access to the Digital Area maps, you can also start the grind for your [Goggles](https://digitalmastersworld.wiki.gg/wiki/Goggles), which give you a decent boost to your damage, but costs a grand total of 150T for max level. As an AA DPS, you'll want the AT/AT goggles. As a SK DPS, you'll want SK/SK. As a TA, you'll want DE/DE.
+		- With access to the Digital Area maps, you can also start the grind for your [Goggles](https://wiki.digitalmasters.world/wiki/index.php/Goggles), which give you a decent boost to your damage, but costs a grand total of 150T for max level. As an AA DPS, you'll want the AT/AT goggles. As a SK DPS, you'll want SK/SK. As a TA, you'll want DE/DE.
 	- "Anomalies are Detected, Investigation Required" - Richard Sampson should have this quest that'll direct you to the Versandi Terminal map and start the questline there. Be warned, the map does have an X-Program debuff that causes DoT and decreases digimon damage. The only methods to dispel this debuff is for the Omegamon Raid in Versandi to be killed, giving a damage buff that overwrites the debuff across the entire map, using an X-Digimon, or using an X-Protector item.
 		- If you have LordKnightmon X/IcyMagnamon X as your journey digimon and plan to quest here, it is a worthwhile reason to use the 30D XAI you were given earlier. One of the later side quests gives a permanent XAI, giving you free access to the X-Antibody evolutions (As long as you have X-Antibody items to fill it with)
 		- Unfortunately, in order to complete the Versandi Terminal Questline, you will need to complete Royal Base (Normal). Do not feel compelled to complete the questline. Come back later once you have the stats.
 	- You can also continue from the Server Continent questline into the Odaiba questline and, afterwards, the Spiral Mountain questline.
 		- If you take this route, you will also be able to complete Gabumon's Challenge - 1 all the way to Garurumon's Challenge - 1
-		- Once you progress into the Spiral Mountain areas, you'll be able to farm the materials to craft the first level of the [Spiral Keyring](https://digitalmastersworld.wiki.gg/wiki/KeyRing), an equipable gear item that starts out weak but gets stronger with each upgrade. However, besides the first upgrade, the keyring requires materials from the Spiral Mountain dungeons, endgame content that you will not be ready for yet.
+		- Once you progress into the Spiral Mountain areas, you'll be able to farm the materials to craft the first level of the [Spiral Keyring](https://wiki.digitalmasters.world/wiki/index.php/KeyRing), an equipable gear item that starts out weak but gets stronger with each upgrade. However, besides the first upgrade, the keyring requires materials from the Spiral Mountain dungeons, endgame content that you will not be ready for yet.
 - You can also opt to move into proper Early Game instead. While questing is important as you'll miss out on Area Completion rewards, you can also balance it with doing dungeons and keep yourself from being burned out.
 	- Before moving into Early Game proper, make sure you have the 'Omega' deck unlocked and active (as SK), the 'Main Characters of the adventure' deck (as AA) or 'Rookie Ramparts' (as Tank)
 
@@ -215,7 +215,7 @@ Congratulations, you've officially moved on from preparing to do content to actu
 Before we establish what your progression should look like, there's are four unmentioned, but important, mechanics: **The Tamer System**, **Accessory Enhancement**, **Skill Levels**, and **Memory Skills**
 
 ### Tamer System
-- The [Tamer System](https://digitalmastersworld.wiki.gg/wiki/Tamer_system) can be split up into 3 separate sections: Tamer Cosmetics, Tamer Passive Skills, and Tamer Skills
+- The [Tamer System](https://wiki.digitalmasters.world/wiki/index.php/Tamer_system) can be split up into 3 separate sections: Tamer Cosmetics, Tamer Passive Skills, and Tamer Skills
 	- Tamer Cosmetics -
 		- When a player uses a Tamer Exchange item and unlocks the passive (or changes their tamer), they can go to their Tamer stat screen and click "Change Tamer" to change the visual appearance of their Tamer to any other Tamer unlocked.
 		- You can also buy Tamer Coins from the Cash Shop to exchange for skins on certain tamers, such as the DATS Uniform for Marcus or the Summer Outfit for Yoshida at the Babel NPC at DATS.
@@ -244,12 +244,12 @@ Before we establish what your progression should look like, there's are four unm
   			- End Game: T.K. Passives OR Yoshino Passives, Enhanced/Ultimate Protection, Enhanced/Ultimate Emergency OR Enhanced/Ultimate Cheer
 
 ### Accessory Enhancement
-- [Accessories (Earrings, Necklaces, Bracelets, Rings and *some* Digivices)](https://digitalmastersworld.wiki.gg/wiki/Clothing#Accessories) can typically be enhanced and/or changed using 3 items:
+- [Accessories (Earrings, Necklaces, Bracelets, Rings and *some* Digivices)](https://wiki.digitalmasters.world/wiki/index.php/Clothing#Accessories) can typically be enhanced and/or changed using 3 items:
 	- Option Change Stone (OCS) - This will re-roll the stat options on a piece of gear. Up to 3 stats can be "locked", but the stone cost of rerolling increases proportionally.
 	- Number Change Stone (NCS) - This will re-roll the stat number of a chosen stat option on a piece of gear. Thanks to DMW-exclusive Quality of Life, a stat number will *not* go down when re-rolled, but also is not guaranteed to go up.
 	- Digitary Power Stone - This will increase the Digitary Power of a piece of gear. The Digitary Power determines the amount of stats given by a piece of gear. The max number is typically 200%. There are 3 types of Digitary Power Stones: normal Digitary Power Stones (+1% if successful, -1% if failed), Shiny Digitary Power Stones (+3% if successful, -2% if failed), and Amazing Digitary Power Stones (Guaranteed +10%).
 - In order to use OCS or NCS, you need "Digiable Power Renewal Number". Every 1 stone costs 1 renewal number. For example, if an option reroll costs 91 Option Change Stones, you need 91 Digiable Power Renewal Number to reroll. In order to increase this number, you need to use Renewal Increase Stones. Similar to Digitary Power Stones, there are three tiers: normal Renewal Increase Stones (a chance of +1 renewal), High Rank Renewal Increase Stones (guaranteed +1 renewal), and Amazing Renewal Increase Stones (guaranteed +5 renewal)
-- You can find the first two tiers of Digitary Power Stones and the normal Renewal Increase Stone at the [QueenChessmon NPC's shop at DATS](https://digitalmastersworld.wiki.gg/wiki/QueenChessmon_(NPC)). Amazing Renewal Increase Stones and Amazing Digitary Power Stones are drops in some dungeons as well the Colosseum Exchange
+- You can find the first two tiers of Digitary Power Stones and the normal Renewal Increase Stone at the [QueenChessmon NPC's shop at DATS](https://wiki.digitalmasters.world/wiki/index.php/QueenChessmon_(NPC)). Amazing Renewal Increase Stones and Amazing Digitary Power Stones are drops in some dungeons as well the Colosseum Exchange
 - Some accessories, such as the Spiral KeyRing and D-Arks, have set stat options, numbers and, potentially even Digitary Power. Generally, these accessories will have 0 Digiable Renewal Increase Numbers when crafted and/or opened.
 - Each class has a different "perfect" set of options on accessories for maximum damage.
 	- The following are the perfect sets, ordered from most important to least important.
@@ -322,7 +322,7 @@ Before we establish what your progression should look like, there's are four unm
 
 ### Skill Levels
 - Every Digimon, when initially hatched, only has a maximum skill level of 10 for each of its skills on each evolution. You gain skill points by killing enemies that you gain experience from, which increases your skill mastery for **that specific evolution and any unlocked evolutions.** Be warned, you gain less skill experience on higher evolutions, so be prepared to grind for a bit.
-- You can increase the maximum skill level **for that specific evolution** using [Skill Digicode](https://digitalmastersworld.wiki.gg/wiki/Skill_DigiCode) items. The increased maximum skill levels do not transfer between evolutions, so be careful on what evolutions you decide to use them on.
+- You can increase the maximum skill level **for that specific evolution** using [Skill Digicode](https://wiki.digitalmasters.world/wiki/index.php/Skill_DigiCode) items. The increased maximum skill levels do not transfer between evolutions, so be careful on what evolutions you decide to use them on.
 	- You cannot increase the amount of skill points you have at your disposal. You will always end up with a maximum of 76 Skill Points. 
 - For SK and AA Digis, this often means that unlocking level 25 will create a division of 72 points invested in their most powerful skill (Typically the F3) and 4 points invested in their lowest cooldown skill (Typically F1)
 	- Generally, AA Digis do not need to go for lv25 skill level as AA skill damage isn't generally worth it.
@@ -333,7 +333,7 @@ Before we establish what your progression should look like, there's are four unm
 ### Memory Skills
 - Memory Skills are extra skills that can be added to a digimon evolution, granting them unique effects. They are optional in the early game, but practically mandatory in midgame and beyond.
 	- They do not transfer between evolutions. If you put a Memory Skill on Gabumon, it will not be accessible on Garurumon and vice versa.
-	- For a more in-depth and proper explanation, see [here](https://digitalmastersworld.wiki.gg/wiki/Memory_Skills)
+	- For a more in-depth and proper explanation, see [here](https://wiki.digitalmasters.world/wiki/index.php/Memory_Skills)
 - They are split into 3 Groups: Offensive, Defensive and Support skills
 	- Offensive Skills can be sub-classed into 2 broad groups: "Rulers" and "Emperors"
 		- All Elements have a "Ruler" and an "Emperor" variation. For example, "Ruler of Darkness" only applies when the digimon using the skill is a Darkness-attribute digimon
@@ -404,7 +404,7 @@ Now that you're ready to progress further, open your Underworld Gear. You've now
   		- You need 40 Uprising Infernal Flame Crystals as material to upgrade your necklace.
   		- You need 40 Flawless Crystals of Trace as material to upgrade your earring.
   		- You need 120 Thunder God's Lightning Crystals as material to upgrade your ring, necklace and earring.
-- (Optional, but recommended) Start running [Digimon Arena](https://digitalmastersworld.wiki.gg/wiki/Digimon_Arena) Normal Difficulty (Colosseum/Colo)
+- (Optional, but recommended) Start running [Digimon Arena](https://wiki.digitalmasters.world/wiki/index.php/Digimon_Arena) Normal Difficulty (Colosseum/Colo)
   	- **Recommended Gear:** Novice Starter Gear
  	- **Recommended Digivice:** Starter Digivice
 	- **Recommended Clothes:** Any
@@ -470,7 +470,7 @@ Acquire your Digivice:
 
 ### Late-Early Game
 
-- Run [Digimon Arena Hero Mode](https://digitalmastersworld.wiki.gg/wiki/Digimon_Arena#Round_Rewards_Colosseum_Hero_Mode/Extreme_Mode) (Colo Hero)
+- Run [Digimon Arena Hero Mode](https://wiki.digitalmasters.world/wiki/index.php/Digimon_Arena#Round_Rewards_Colosseum_Hero_Mode/Extreme_Mode) (Colo Hero)
 	- **Recommended Gear:** Radiant Four Holy Beast Lv.5 Gear + Royal : X-Knight Bracelet/Underworld Gear Set
  	- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 	- **Recommended Clothes:** Any
@@ -502,7 +502,7 @@ Acquire your Digivice:
 
 
 
-- Farm [Boundaries of Yin and Yang](https://digitalmastersworld.wiki.gg/wiki/Boundaries_of_Yin_and_Yang)/[Boundaries of Yin and Yang SSS](https://digitalmastersworld.wiki.gg/wiki/Boundaries_of_Yin_and_Yang_(SSS)) (FDG/FDGSSS)
+- Farm [Boundaries of Yin and Yang](https://wiki.digitalmasters.world/wiki/index.php/Boundaries_of_Yin_and_Yang)/[Boundaries of Yin and Yang SSS](https://wiki.digitalmasters.world/wiki/index.php/Boundaries_of_Yin_and_Yang_(SSS)) (FDG/FDGSSS)
 	- **Recommended Gear:** Radiant Four Holy Beast Lv.5 Gear + Royal : X-Knight Bracelet/Underworld Gear Set
  	- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 	- **Recommended Clothes:** Any
@@ -534,13 +534,13 @@ Here on out, you have several tasks to progress:
 
 - **Recommended order: Susanoomon Shin -> Fanglongmon Shin -> Omegamon Alter-B**
 - While it is possible to go for Omegamon Alter-B first, the vast majority of random parties look for SSS+ DPS, rather than SSS DPS. Susanoomon Shin and Fanglongmon Shin are also technically the most accessible as they only require Shopping Mall, which is a solo dungeon.
-- Susanoomon Shin guide [here](https://digitalmastersworld.wiki.gg/wiki/Advanced_Spirit_System). Keep in mind, you will also need base [Susanoomon](https://digitalmastersworld.wiki.gg/wiki/Guide:Susanoomon) as well.
+- Susanoomon Shin guide [here](https://wiki.digitalmasters.world/wiki/index.php/Advanced_Spirit_System). Keep in mind, you will also need base [Susanoomon](https://wiki.digitalmasters.world/wiki/index.php/Guide:Susanoomon) as well.
 	- Susanoomon Shin requires 42 Cosmic Souls, which drop from the Susanoomon (Shin) enemy summoned from Supreme Evolution Summon V1 Cards.
 		- Shopping Mall dungeon gives 6, requiring a total of 7 successful runs.
   	- You will also need 2 Spirit of the Solar and 2 Spirit of the Lunar.
   		- Spirit of the Solar can be acquired by sacrificing Solar-MagnaGarurumon at the Susanoomon (Shin) NPC in DATS. In order to acquire Solar-MagnaGarurumon, you must sacrifice one of the H and B versions of the Spirits of Light, Thunder, Darkness, Water, and Steel at the Susanoomon (Shin) NPC at DATS>.
   		- Spirit of the Lunar can be acquired by sacrificing Lunar-KaiserGreymon at the Susanoomon (Shin) NPC in DATS. In order to acquire Lunar-KaiserGreymon, you must sacrifice one of the H and B versions of the Spirits of Fire, Wind, Ice, Wood, and Earth at the Susanoomon (Shin) NPC at DATS>.
-- Fanglongmon Shin guide located [here](https://digitalmastersworld.wiki.gg/wiki/Guide:Fanglongmon_(Shin)). Keep in mind, akin to Susanoomon Shin, you will need base Fanglongmon as well.
+- Fanglongmon Shin guide located [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:Fanglongmon_(Shin)). Keep in mind, akin to Susanoomon Shin, you will need base Fanglongmon as well.
 	- Fanglongmon Shin requires 35 Dragon Blood, which drops from the Fanglongmon (Shin) enemy summoned from Supreme Evolution Summon V2 Cards.
 		- Shopping Mall dungeon gives 5, requiring a total of 7 successful runs.
 		- Due to being able to collect cards from Shopping Mall, it is possible to get Fanglongmon Shin before getting Alter-B
@@ -551,8 +551,8 @@ Here on out, you have several tasks to progress:
   	   		- Zhuqiaomon: Uprising Infernal Flame Crystal. This is obtained from the Uprising Flame [Hard]/SSS dungeon.
   	     	- Baihumon: Flawless Crystal of Trace. This is obtained from the Trace of Black Steel [Hard]/SSS dungeon.
   	      	- Qinglongmon: Thunder God's Lightning Crystal. This is obtained from the Descending Thunder God [Hard]/SSS dungeon.
-- Omegamon Alter-B guide located [here](https://digitalmastersworld.wiki.gg/wiki/Guide:Omegamon_Alter-B). If you obtained the Omega deck earlier on, you should have the requisite digimon, Omegamon Alter-S.
-	- Collecting the components for the Alpha part (Sample A) requires you to clear the [Berserk Arena](https://digitalmastersworld.wiki.gg/wiki/Berserk_Arena) dungeon.
+- Omegamon Alter-B guide located [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:Omegamon_Alter-B). If you obtained the Omega deck earlier on, you should have the requisite digimon, Omegamon Alter-S.
+	- Collecting the components for the Alpha part (Sample A) requires you to clear the [Berserk Arena](https://wiki.digitalmasters.world/wiki/index.php/Berserk_Arena) dungeon.
 		- Unlike most Dungeons, it requires 2 tanks and 2 dps. You will be fighting two bosses at the same time: Omegamon Alter-S and Omegamon Zwart.
 		- 1 DPS and 1 Tank should be Vaccine. The other DPS and Tank should be Data. The Vaccine DPS and Tank will take on Alter-S, the Data DPS and Tank will take on Zwart.
 		- The Bosses are linked to a limited extent. Every 20%, starting at 80%, the bosses will summon a minion and give a debuff onto the Tank and DPS that increases the damage they take and reflects any damage they do on the boss back onto them. In order to dispel the debuff, the **other side** must kill their minion.
@@ -568,8 +568,8 @@ Here on out, you have several tasks to progress:
 <summary>For AA DPS</summary>
 
 - **Recommended order: BloomLordmon -> DarknessBagramon/Shoutmon X7**
-- BloomLordmon (guide [here](https://digitalmastersworld.wiki.gg/wiki/Guide:BloomLordmon)) requires running the solo dungeon, [Shopping Mall](https://digitalmastersworld.wiki.gg/wiki/Shopping_Mall), a minimum of 15 successful times as well as leveling and sacrificing 40 Palmon (Original) at the BloomLordmon NPC in DATS. Make note, BloomLordmon can drop up to 3 eggs per successful run.
-- After obtaining BloomLordmon, run the 4-player dungeon [Bagramon's Domain](https://digitalmastersworld.wiki.gg/wiki/Bagramon%27s_Domain) for DarknessBagramon (guide [here](https://digitalmastersworld.wiki.gg/wiki/Guide:DarknessBagramon)) as your Virus SSS+ and Shoutmon X7 (guide [here](https://digitalmastersworld.wiki.gg/wiki/Guide:Shoutmon_X7)) as your Data SSS+. Similar to BloomLordmon, you will need at least 15 successful runs. **You will need a tank.**
+- BloomLordmon (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:BloomLordmon)) requires running the solo dungeon, [Shopping Mall](https://wiki.digitalmasters.world/wiki/index.php/Shopping_Mall), a minimum of 15 successful times as well as leveling and sacrificing 40 Palmon (Original) at the BloomLordmon NPC in DATS. Make note, BloomLordmon can drop up to 3 eggs per successful run.
+- After obtaining BloomLordmon, run the 4-player dungeon [Bagramon's Domain](https://wiki.digitalmasters.world/wiki/index.php/Bagramon%27s_Domain) for DarknessBagramon (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:DarknessBagramon)) as your Virus SSS+ and Shoutmon X7 (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:Shoutmon_X7)) as your Data SSS+. Similar to BloomLordmon, you will need at least 15 successful runs. **You will need a tank.**
 	- For X7, you will need at least 10 copies of each component digimon for X7 (Shoutmon, Greymon (C) and Mailbirdramon) as well as all the digimon required for X5 for the X7 quest itself.
  		- The ten copies can be sacrificed into Souls at the Shoutmon X7 NPC at DATS. Once you've completed the X7 questline, you'll be able to complete a daily at OmegaShoutmon NPC in D-Terminal. You will need one of each soul to complete the daily, which will grant you a 'Burning Rocker' item. You will need 10, combined with the 15 Divine Aura, to make the Shoutmon X7 items.
 
@@ -580,13 +580,13 @@ Here on out, you have several tasks to progress:
 - **Recommended order: BlackShoutmon X7 -> CosmicSusanoomon (Shin) -> SK SSS+ \[for Deck Purposes] -> AA SSS+ \[for Deck Purposes] -> Lucemon Satan Mode (Shin)**
 - Unlike AA DPS or SK DPS, Tank SSS+ aren't required for later content. While they make content easier/faster, they are not required for actually doing the content.
 	- That said, they do all
-- BlackShoutmon X7 (guide [here](https://digitalmastersworld.wiki.gg/wiki/Guide:BlackShoutmonX7)) requires only a single item obtained from GreenZone (EX).
+- BlackShoutmon X7 (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:BlackShoutmonX7)) requires only a single item obtained from GreenZone (EX).
 	- Unlike most other dungeons in the game, this is a single-player Tank only dungeon. You will need to use Shoutmon DX, otherwise you will get one-shot guaranteed.
 	- It is effectively a Tank Skill Check. If you're bad at tanking, this dungeon will teach you to be better.
 - Lucemon Satan Mode (Shin) requires the Dark Data item, obtained by completing a quest from Culumon which requires you to kill the boss of Mysterious Underground [TA], as well as 6 Sin items.
 	- Mysterious Underground [TA] is accessible at the GulusGammamon NPC in D-Terminal. Just like GreenZone (EX), it is a "tank check" dungeon that requires a specific digimon: CosmicSusanoomon.
  	- Each Sin can be obtained by hatching one of the other remaining Demon Lord digimon and sacrificing them at the Lucemon Falldown Mode NPC in DATS.
-- CosmicSusanoomon (Shin) guide [here](https://digitalmastersworld.wiki.gg/wiki/Guide:BlackShoutmonX7).
+- CosmicSusanoomon (Shin) guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:BlackShoutmonX7).
 	- In order to make CosmicSusanoomon (Shin), you need one Spirit of the Lunar and one Spirit of the Solar.
  		- Spirit of the Solar can be acquired by sacrificing Solar-MagnaGarurumon at the Susanoomon (Shin) NPC in DATS. In order to acquire Solar-MagnaGarurumon, you must sacrifice one of the H and B versions of the Spirits of Light, Thunder, Darkness, Water, and Steel at the Susanoomon (Shin) NPC at DATS>.
   		- Spirit of the Lunar can be acquired by sacrificing Lunar-KaiserGreymon at the Susanoomon (Shin) NPC in DATS. In order to acquire Lunar-KaiserGreymon, you must sacrifice one of the H and B versions of the Spirits of Fire, Wind, Ice, Wood, and Earth at the Susanoomon (Shin) NPC at DATS>.
@@ -738,7 +738,7 @@ As a general notice, by this point in your progression, you should start working
 
 ### Post-Clothing/Second Tier-Digivice Tasks
 
-- Run [Digimon Arena Extreme Mode](https://digitalmastersworld.wiki.gg/wiki/Digimon_Arena#Round_Rewards_Colosseum_Hero_Mode/Extreme_Mode) (Colo EX)
+- Run [Digimon Arena Extreme Mode](https://wiki.digitalmasters.world/wiki/index.php/Digimon_Arena#Round_Rewards_Colosseum_Hero_Mode/Extreme_Mode) (Colo EX)
 	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet + Tamer's Goggles
 	- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Any [Tank]
@@ -756,7 +756,7 @@ As a general notice, by this point in your progression, you should start working
         	- Sometimes the Ebemon fail to spawn. If that occurs, continue attacking Millenniummon.
 		- Susanoomon can use a giant split circle on one of the DPS.
 
-- Royal Base [[Hard]](https://digitalmastersworld.wiki.gg/wiki/Royal_Base_Hard) (RBH)
+- Royal Base [[Hard]](https://wiki.digitalmasters.world/wiki/index.php/Royal_Base_Hard) (RBH)
 	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet + Tamer's Goggles
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -825,7 +825,7 @@ As a general notice, by this point in your progression, you should start working
 
 As you are officially in Spiral content, you should ensure (if you haven't already) that you've started on your Spiral KeyRing for your class, which is craftable at the Tai NPC in DATS. Each Spiral Dungeon (with exception to Void Space [Hard]) provides you the materials to further upgrade your Spiral KeyRing, culminating at KeyRing Lv.10.
 
-- [Marine Dragon Domain](https://digitalmastersworld.wiki.gg/wiki/Marine_Dragon_Domain) (MDG)
+- [Marine Dragon Domain](https://wiki.digitalmasters.world/wiki/index.php/Marine_Dragon_Domain) (MDG)
 	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Ultimate : Yggdrasil Bracelet [Journey] + Tamer's Goggles + KeyRing Lv.1
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -841,7 +841,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- 50 for Void Digivice
       	- 50 for Void DigiAura 
 	- You can craft passes for MDG by using 200 Marine Essence at the WarGreymon NPC at the Forest of the Beginning. Marine Essence is dropped by any mob on the Forest of the Beginning map of Spiral Mountain.
-- [Front Yard of Marionette Mansion](https://digitalmastersworld.wiki.gg/wiki/Front_Yard_of_Marionette_Mansion) (PDG)
+- [Front Yard of Marionette Mansion](https://wiki.digitalmasters.world/wiki/index.php/Front_Yard_of_Marionette_Mansion) (PDG)
 	- **Recommended Gear:** Ring of the Marine Dragon + Fanglongmon's Ultimate Ancient Gear [Journey] + Ultimate : Yggdrasil Bracelet [Journey] + Complete Tamer's Goggles + KeyRing Lv.3
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -856,7 +856,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- 50 for Void Digivice
       	- 50 for Void DigiAura 
 	- You can craft passes for PDG by using 200 Floras Essence at the Hikari NPC at the Forest of the Marionette. Floras Essence is dropped by any mob on the Forest of the Marionette map of Spiral Mountain.
-- [Back of the Empire](https://digitalmastersworld.wiki.gg/wiki/Back_of_the_Empire) (Mugen DG)
+- [Back of the Empire](https://wiki.digitalmasters.world/wiki/index.php/Back_of_the_Empire) (Mugen DG)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Fanglongmon's Ultimate Ancient Earring [Journey] + Ultimate : Yggdrasil Bracelet [Journey] + Complete Tamer's Goggles + KeyRing Lv.5
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -870,7 +870,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- 50 for Void Digivice
       	- 50 for Void DigiAura 
 	- You can craft passes for Mugen DG by using 200 Metal Essence at the Andromon NPC at the Underground City. Metal Essence is dropped by any mob on the Metal Empire and Underground City maps of Spiral Mountain.
-- [Stage of Clown](https://digitalmastersworld.wiki.gg/wiki/Stage_of_Clown) (Pied DG)
+- [Stage of Clown](https://wiki.digitalmasters.world/wiki/index.php/Stage_of_Clown) (Pied DG)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Ultimate : Yggdrasil Bracelet [Journey] + Complete Tamer's Goggles + KeyRing Lv.7
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -883,7 +883,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- 50 for Void Digivice
       	- 50 for Void DigiAura 
     - You can craft passes for Pied DG by using 200 Nightmare Essence at the Angewomon NPC at the Top of a Nightmare map. Nightmare Essence is dropped by any mob on the Top of a Nightmare map of Spiral Mountain.
- - [Odaiba Park](https://digitalmastersworld.wiki.gg/wiki/Odaiba_Park)
+ - [Odaiba Park](https://wiki.digitalmasters.world/wiki/index.php/Odaiba_Park)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.7
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
