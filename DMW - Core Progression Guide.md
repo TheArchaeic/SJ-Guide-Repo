@@ -205,7 +205,11 @@ At this point in time you now have 2 options:
 
 ### Method B: Tour
 
-### Method C: Crown/Cash Shop Items 
+### Method C: Crown/Cash Shop Items [Not recommended!!]
+
+While this route is quick and easy money, it *does* require real life money to make the best use of. In the most simplest of terms: You buy crown and then "sell" the crown to players for in-game currency. Typically, this will involve buying the most commonly sold items (Masters Membership Packages, Mysterious Digimon Boxes, such as those for Omegamon Merciful Mode or the generic "Mysterious Data Box" for SSS+) and selling them for their rough market value to your fellow players. Typically, these items are high value and players are willing to spend for it.
+
+However, it does run the real risk of not being as "worth" in the event that players are simply unable to afford your prices, leaving you with crown/items you may not want or use.
 
 # Early Game
 
