@@ -244,7 +244,7 @@ Before we establish what your progression should look like, there's are four unm
   			- End Game: T.K. Passives OR Yoshino Passives, Enhanced/Ultimate Protection, Enhanced/Ultimate Emergency OR Enhanced/Ultimate Cheer
 
 ### Accessory Enhancement
-- [Accessories (Earrings, Necklaces, Bracelets, Rings and *some* Digivices)](https://wiki.digitalmasters.world/wiki/index.php/Clothing#Accessories) can typically be enhanced and/or changed using 3 items:
+- [Accessories (Earrings, Necklaces, Bracelets, Rings and *some* Digivices)](https://wiki.digitalmasters.world/wiki/index.php/Equipment#Accessories) can typically be enhanced and/or changed using 3 items:
 	- Option Change Stone (OCS) - This will re-roll the stat options on a piece of gear. Up to 3 stats can be "locked", but the stone cost of rerolling increases proportionally.
 	- Number Change Stone (NCS) - This will re-roll the stat number of a chosen stat option on a piece of gear. Thanks to DMW-exclusive Quality of Life, a stat number will *not* go down when re-rolled, but also is not guaranteed to go up.
 	- Digitary Power Stone - This will increase the Digitary Power of a piece of gear. The Digitary Power determines the amount of stats given by a piece of gear. The max number is typically 200%. There are 3 types of Digitary Power Stones: normal Digitary Power Stones (+1% if successful, -1% if failed), Shiny Digitary Power Stones (+3% if successful, -2% if failed), and Amazing Digitary Power Stones (Guaranteed +10%).
@@ -580,7 +580,7 @@ Here on out, you have several tasks to progress:
 - **Recommended order: BlackShoutmon X7 -> CosmicSusanoomon (Shin) -> SK SSS+ \[for Deck Purposes] -> AA SSS+ \[for Deck Purposes] -> Lucemon Satan Mode (Shin)**
 - Unlike AA DPS or SK DPS, Tank SSS+ aren't required for later content. While they make content easier/faster, they are not required for actually doing the content.
 	- That said, they do all
-- BlackShoutmon X7 (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:BlackShoutmonX7)) requires only a single item obtained from GreenZone (EX).
+- BlackShoutmon X7 (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:BlackShoutmon_X7)) requires only a single item obtained from GreenZone (EX).
 	- Unlike most other dungeons in the game, this is a single-player Tank only dungeon. You will need to use Shoutmon DX, otherwise you will get one-shot guaranteed.
 	- It is effectively a Tank Skill Check. If you're bad at tanking, this dungeon will teach you to be better.
 - Lucemon Satan Mode (Shin) requires the Dark Data item, obtained by completing a quest from Culumon which requires you to kill the boss of Mysterious Underground [TA], as well as 6 Sin items.
@@ -708,21 +708,21 @@ As a general notice, by this point in your progression, you should start working
 
 - After acquiring the D-Ark Lv5 [AA DPS: And acquiring your VA SSS+], you'll be well equipped enough to take on the Digital Area dungeons for the Rage and Uncontrollable Rage D-Ark upgrades. These dungeons all require a tank.
     - Just like Vajra Hard and Vika Hard, they drop Character Bound and non-Character Bound materials per successful clear.
-    - Burning Battle Field
+    - [Burning Battle Field](https://wiki.digitalmasters.world/wiki/index.php/Burning_Battle_Field)
 		- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
  		- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 		- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Any [Tank]
  		- **Recommended Deck:** Ouroboros [SK]/Judicium Noctis [AA]/'Brick Wall/Aegis of the Divide' [TA]
         - AA DPS - You will need 300 total materials for both upgrades. If you keep and convert the non-CB items, you only have to run the dungeon 60 total times. If you choose to sell the non-CB items, you will need 100 total dungeon runs.
         - Tank - You will need 150 total materials for both upgrades. If you keep and convert the non-CB items, you only have to run the dungeon 30 total times. If you choose to sell the non-CB items, you will need 50 total dungeon runs.
-    - Chaotic Battle Field
+    - [Chaotic Battle Field](https://wiki.digitalmasters.world/wiki/index.php/Chaotic_Battle_Field)
 		- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
  		- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 		- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Any [Tank]
  		- **Recommended Deck:** Ouroboros [SK]/Judicium Noctis [AA]/'Brick Wall/Aegis of the Divide' [TA]
         - AA DPS - You will need 150 total materials for both upgrades. If you keep and convert the non-CB items, you only have to run the dungeon 30 total times. If you choose to sell the non-CB items, you will need 50 total dungeon runs.
         - Tank - You will need 300 total materials for both upgrades. If you keep and convert the non-CB items, you only have to run the dungeon 60 total times. If you choose to sell the non-CB items, you will need 100 total dungeon runs.
-    - Final Battle
+    - [Final Battle](https://wiki.digitalmasters.world/wiki/index.php/Final_Battle)
 		- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
  		- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 		- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Any [Tank]
@@ -756,7 +756,7 @@ As a general notice, by this point in your progression, you should start working
         	- Sometimes the Ebemon fail to spawn. If that occurs, continue attacking Millenniummon.
 		- Susanoomon can use a giant split circle on one of the DPS.
 
-- Royal Base [[Hard]](https://wiki.digitalmasters.world/wiki/index.php/Royal_Base_Hard) (RBH)
+- [Royal Base [Hard]](https://wiki.digitalmasters.world/wiki/index.php/Royal_Base_(Hard)) (RBH)
 	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet + Tamer's Goggles
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -870,7 +870,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- 50 for Void Digivice
       	- 50 for Void DigiAura 
 	- You can craft passes for Mugen DG by using 200 Metal Essence at the Andromon NPC at the Underground City. Metal Essence is dropped by any mob on the Metal Empire and Underground City maps of Spiral Mountain.
-- [Stage of Clown](https://wiki.digitalmasters.world/wiki/index.php/Stage_of_Clown) (Pied DG)
+- [Stage Of Clown](https://wiki.digitalmasters.world/wiki/index.php/Stage_Of_Clown) (Pied DG)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Ultimate : Yggdrasil Bracelet [Journey] + Complete Tamer's Goggles + KeyRing Lv.7
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -892,7 +892,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 
 # End Game
 
-- [Void Space](https://digitalmastersworld.wiki.gg/Void_Space)
+- [Void Space](https://wiki.digitalmasters.world/wiki/index.php/Void_Space_Dungeon)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.9
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -901,22 +901,39 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
     - Unlike other dungeons in the game, it requires no passes. Instead, upon reaching the 'Void Space' map and clearing the quest "With Everyone", you unlock a new Weekly Quest on your Digivice that gives you "DNA of Absolute Darkness". Upon clear of the dungeon, you obtain a "Sealed Box of Nothingness". At the Taichi NPC at DATS Center, you can combine the "DNA of Absolute Darkness" with the "Sealed Box of Nothingness" to create the "Unsealed Box of Absolute Nothingness", which is the true reward box for the Apocalymon dungeon.
 		- There is also a weekly quest called "Power of Darkness" that requires 7 Apocalymon kills. Upon doing so, you receive 7 free "Unsealed Box of Absolute Nothingness"
  	- You will need of a total of **730 Cores of Nothingness** to fully upgrade all Spiral-related gear:
+  		- **Note: If you complete every weekly and collect all the available DNA per week, it would take _<ins>27 weeks</ins>_ to finish** 
   		- 30 for KeyRing Lv.10
      	- 600 for 4 Void Crystals
       		- 150 per Void Crystal to "corrupt" your Ring of the Marine Dragon, Necklace of the Wooden Puppet, Earring of the Metallic Beast, and Bracelet of the Cruel Clown
       	- 50 for Void Digivice
       	- 50 for Void DigiAura
 	- **Notice:** Corrupted Gear starts at 100% Digitary Power and reaches a maximum of 130% Digitary Power. This amount can only increase from two types of items: Dark Power Stones and Void Power Stones. Both Power Stones can drop from the "Unsealed Box of Absolute Nothingness", while Dark Power Stones have a rare chance of dropping from the earlier Spiral dungeons.
-- [Fanglongmon Dungeon (Hard)](https://digitalmastersworld.wiki.gg/Fanglongmon_Dungeon_(Hard)) (FDGH)
+- [Fanglongmon Dungeon (Hard)](https://wiki.digitalmasters.world/wiki/index.php/Fanglongmon_Dungeon_(Hard)) (FDGH)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Corrupted Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.10
 	- **Recommended Digivice:** Void Digivice
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
 	- **Recommended Deck:** Legendary Core [SK]/Order of the Eclipsed Genesis [AA]/TSB: Crown [TA]
- - [Void Space \[Hard\]](https://digitalmastersworld.wiki.gg/Void_Space)
+ 	- In order to create a maxed out set of Fanglongmon's Shining Clothes, you need 600 Shining Fanronkou from this dungeon (amongst other items)
+  		- **Note A: You will need to do this once for each piece of clothing, for a total of 6 times.**
+    	- **Note B: If you complete the milestones for Fanglongmon Dungeon [Hard] (50, 100, 150, 200, 250, 300, 350, 400), you obtain a bonus of 200 Shining Fanronkou. This reduces the amount of necessary runs for your first set of clothes to 400.**
+     	- Lv.2 Upgrade: 10 Shining Fanronkou
+      	- Lv.3 Upgrade: 15 Shining Fanronkou
+     	- Lv.4 Upgrade: 18 Shining Fanronkou
+      	- Lv.5 Upgrade: 25 Shining Fanronkou
+     	- Class Upgrade: 32 Shining Fanronkou
+ - [Void Space \[Hard\]](https://wiki.digitalmasters.world/wiki/index.php/Void_Space_Dungeon)
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Corrupted Earring of the Metallic Beast + Corrupted Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.10
 	- **Recommended Digivice:** Void Digivice
 	- **Recommended Clothes:** Fanglongmon's Shining Clothes Set [Class Upgrade]
 	- **Recommended Deck:** Legendary Core [SK]/Order of the Eclipsed Genesis [AA]/TSB: Eternal Domninion [TA]
+ 	- Unlike most dungeons, Void Space [Hard] tickets are consumed **upon clear** rather than upon entry.
+  	- In order to get a fully upgraded set of Void DigiAura, you need 200 Void Energy.
+   		- **Note: If you complete the Milestones of Void Space [Hard] (30, 50, 70, 100, 150), you will get a bonus 50 Void Energy, reducing the amount of necessary runs for your first Void DigiAura to 150 instead of 200.**
+   		- Lv.2: 30 Void Energy
+   		- Lv.3: 30 Void Energy
+   		- Lv.4: 30 Void Energy
+   		- Lv.5: 30 Void Energy
+     	- Class Upgrade: 80 Void Energy
 
 # Deck System Guideline
 
