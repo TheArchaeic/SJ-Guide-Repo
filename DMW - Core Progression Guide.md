@@ -205,6 +205,46 @@ At this point in time you now have 2 options:
 
 ### Method B: Tour
 
+If you are unaware, what we refer to as "Tour" is the back-to-back raid boss rush, usually implemented in a way that players are smoothly transitioning from one boss to the next with general ease. Despite most players typically referring to one set of "Tour", there are in fact three "Tours", however the third one is effectively useless now. Each one happens once per hour.
+
+__Forest Tour__
+- Map(s): Forest Area (Tour)
+	- This map is accessible from the Dukemon NPC on the Forest Area map of the Digital Area section of the Digital World.
+- Total Reward Amount: 2.4T
+- Boss Order + Important Rewards:
+	- Orochimon - 3 100M Bullions, Orochimon Data (not guaranteed drop)
+ 	- Mugendramon - 3 100M Bullions, Mugen Data (not guaranteed drop)
+  	- Chaosdramon (Spawns after Mugen is killed) - 3 100M Bullions, Chaos Data (not guaranteed drop)
+  	- BanchouLeomon - 3 100M Bullions, Bancho Data (not guaranteed drop)
+  	- Beelzebumon [Demon] - 3 100M Bullions, Beelzemon Data (not guaranteed drop)
+  	- Megidramon (Spawns after Beelzebumon [Demon] is killed) - 3 100M Bullions, Megidramon Data (not guaranteed drop)
+  	- Beelzemon [Reinforced Demon] - 3 100M Bullions, Beelzemon Data (not guaranteed drop)
+  	- Zhuqiaomon - 3 100M Bullions, Zhuqiamon Data (not guaranteed drop)
+- Extra Info: This tour is self-contained to one map where every player is locked to one random channel (It does not change unless the server goes down.) If your computer is prone to crashes or you need to make/upgrade your Goggles (Majority of players who need this guide), this tour should be something you focus on doing every hour.
+
+__Spiral Tour__
+- Map(s): Forest of the Beginning -> Forest of the Marionette -> Metal Empire -> Top of the Nightmare
+	- These maps are accessible once you complete the Tokyo-Odaiba area questline (The continuation of the Digimon Adventure 01 questline, after Server Continent Area) and are unlocked as you progress through the Spiral Mountain questline.
+- Total Reward Amount: 3.6T
+- Boss Order + Important Rewards:
+	- Forest of the Beginning:
+ 		- Shellmon - 100M Bullion, Shellmon Seal (not guaranteed drop), Raid Essence (not guaranteed drop)
+   		- MegaSeadramon - 100M Bullion, Raid Essence (not guaranteed drop)
+     	- Anomalocarimon - 100M Bullion, Anomalocarimon Seal (not guaranteed drop), Raid Essence (not guaranteed drop)
+	- Forest of the Marionette:
+ 		- Gerbemon - 100M Bullion, Raid Essence (not guaranteed drop)
+   		- MetalGarurumon - 100M Bullion, Raid Essence (not guaranteed drop)
+     	- MetalEtemon - 100M Bullion, Raid Essence (not guaranteed drop)
+	- Metal Empire:
+ 		- MegaDramon - 100M Bullion, MegaDramon Seal (not guaranteed drop), Raid Essence (not guaranteed drop)
+   		- Gigadramon - 100M Bullion, Raid Essence (not guaranteed drop)
+     	- WaruMonzaemon - 100M Bullion, Raid Essence (not guaranteed drop)
+	- Top of the Nightmare:
+ 		- LadyDevimon - 100M Bullion, Raid Essence (not guaranteed drop)
+   		- Evilmon - 100M Bullion, Evilmon Seal (not guaranteed drop), Raid Essence (not guaranteed drop)
+     	- Piedmon - 100M Bullion, Raid Essence (not guaranteed drop)
+- Extra Info: This tour spans 4 maps over 3 channels each. Once you arrive at a map, you'll complete all three bosses of Channel 0, then swap to Channel 1, then Channel 2. This will repeat on each map for each set of bosses. Since there is a lot of teleporting and loading, weaker/poor compatibility computers may find themselves disconnecting or crashing significantly more often compared to Forest Tour. On top of that, besides the greater monetary value, there is no reason to run this tour compared to Forest Tour. Raid Essence is only used to craft Aura of Domination for each respective Dark Masters, which is only used to craft Reborn Capsules for the Reborn process (Something you should only worry about much later in your progression).
+
 ### Method C: Crown/Cash Shop Items [Not recommended!!]
 
 While this route is quick and easy money, it *does* require real life money to make the best use of. In the most simplest of terms: You buy crown and then "sell" the crown to players for in-game currency. Typically, this will involve buying the most commonly sold items (Masters Membership Packages, Mysterious Digimon Boxes, such as those for Omegamon Merciful Mode or the generic "Mysterious Data Box" for SSS+) and selling them for their rough market value to your fellow players. Typically, these items are high value and players are willing to spend for it.
