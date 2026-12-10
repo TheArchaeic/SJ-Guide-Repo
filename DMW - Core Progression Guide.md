@@ -205,7 +205,7 @@ At this point in time you now have 2 options:
 
 ### Method B: Tour
 
-If you are unaware, what we refer to as "Tour" is the back-to-back raid boss rush, usually implemented in a way that players are smoothly transitioning from one boss to the next with general ease. Despite most players typically referring to one set of "Tour", there are in fact three "Tours", however the third one is effectively useless now. Each one happens once per hour.
+If you are unaware, what we refer to as "Tour" is the back-to-back raid boss rush, usually implemented in a way that players are smoothly transitioning from one boss to the next with general ease. Despite most players typically referring to one set of "Tour", there are in fact three "Tours", however the third one is effectively useless now (and will not be covered in this guide). Each one happens once per hour.
 
 __Forest Tour__
 - Map(s): Forest Area (Tour)
