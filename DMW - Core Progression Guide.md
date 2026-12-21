@@ -958,21 +958,21 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
 	- **Recommended Deck:** Legendary Core [SK]/Order of the Eclipsed Genesis [AA]/TSB: Crown [TA]
  	- In order to create a maxed out set of Fanglongmon's Shining Clothes, you need 600 Shining Fanronkou from this dungeon (amongst other items)
-  		- **Note A: You will need to do this once for each piece of clothing, for a total of 6 times.**
-    	- **Note B: If you complete the milestones for Fanglongmon Dungeon [Hard] (50, 100, 150, 200, 250, 300, 350, 400), you obtain a bonus of 200 Shining Fanronkou. This reduces the amount of necessary runs for your first set of clothes to 400.**
+  		- **Note A: You will need to upgrade each piece of clothing. Each clothing pieces costs 100 Shining Fanronkou to upgrade, for a total of 600.**
+    	- **Note B: If you complete the milestones for Fanglongmon Dungeon [Hard] (50, 100, 150, 200, 250, 300, 350, 400), you obtain a total bonus of 200 Shining Fanronkou. This reduces the amount of necessary runs for your first set of clothes to 400.**
      	- Lv.2 Upgrade: 10 Shining Fanronkou
       	- Lv.3 Upgrade: 15 Shining Fanronkou
      	- Lv.4 Upgrade: 18 Shining Fanronkou
       	- Lv.5 Upgrade: 25 Shining Fanronkou
      	- Class Upgrade: 32 Shining Fanronkou
  - [Void Space \[Hard\]](https://wiki.digitalmasters.world/wiki/index.php/Void_Space_Dungeon)
-	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Corrupted Earring of the Metallic Beast + Corrupted Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.10
+	- **Recommended Gear:** Ring of the Marine Dragon + Corrupted Necklace of the Wooden Puppet + Corrupted Earring of the Metallic Beast + Corrupted Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.10
 	- **Recommended Digivice:** Void Digivice
 	- **Recommended Clothes:** Fanglongmon's Shining Clothes Set [Class Upgrade]
 	- **Recommended Deck:** Legendary Core [SK]/Order of the Eclipsed Genesis [AA]/TSB: Eternal Domninion [TA]
  	- Unlike most dungeons, Void Space [Hard] tickets are consumed **upon clear** rather than upon entry.
   	- In order to get a fully upgraded set of Void DigiAura, you need 200 Void Energy.
-   		- **Note: If you complete the Milestones of Void Space [Hard] (30, 50, 70, 100, 150), you will get a bonus 50 Void Energy, reducing the amount of necessary runs for your first Void DigiAura to 150 instead of 200.**
+   		- **Note: If you complete the Milestones of Void Space [Hard] (30, 50, 70, 100, 150), you will get a total bonus of 50 Void Energy, reducing the amount of necessary runs for your first Void DigiAura to 150 instead of 200.**
    		- Lv.2: 30 Void Energy
    		- Lv.3: 30 Void Energy
    		- Lv.4: 30 Void Energy
