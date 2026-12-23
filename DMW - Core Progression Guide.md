@@ -20,7 +20,9 @@ As partially mentioned above, DMW introduces a rudimentary **Class System**. All
 - <img width="49" height="30" alt="SupporterA" src="https://github.com/user-attachments/assets/c24fc410-bca0-46fa-8a47-cb70f15a60b2" align="center"/> - Support Digimon fall into one of the two DPS classes. However, they have an effect on their F3 that gives a damage boost to the DPS class they fall into. Conversely, they deal less damage overall compared to an equally ranked DPS.
 	- As an exception, UlforceVeedramon Future Mode has a defensive F3 and F4. He also can be used as a SK DPS or an AA DPS, depending on the user's gear.
 - <img width="49" height="30" alt="Hybrid_Icon" src="https://github.com/user-attachments/assets/d85b4f40-d0eb-41e4-a30d-c390f91425c3" align="center"/> - Hybrid Digimon are digimon that can be played as either an AA DPS or a SK DPS, not both at once.
-	- At the time of this writing, HB is reserved for our U Digimon: Omegamon Merciful Mode and ChaosDukemon/Dukemon Crimson Mode (Awaken).
+	- At the time of this writing, HB is reserved for two of our U Digimon: Omegamon Merciful Mode and ChaosDukemon/Dukemon Crimson Mode (Awaken).
+- As a *special exception*, all U rank Digimon were given a Class Switch upgrade. This allows all U digimon to be played as any of the roles with specific skill effects for each.
+	- As mentioned above, Omegamon Merciful Mode and ChaosDukemon/Dukemon Crimson Mode (Awaken) do not have individual DPS classes, but have a joint Hybrid class for both DPS classes to utilize.
 
 Now that you (hopefully) understand the different classes, we can go over the pros and cons of the two DPS classes:
 - SK DPS
