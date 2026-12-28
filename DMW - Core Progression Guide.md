@@ -1000,6 +1000,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 9. Royal Knights X/Demon Lords X
 10. Legendary Core
 	- It is technically possible to skip directly from Ouroboros/Celestfracture to Legendary Core. The hardest dungeon amongst the SSS+ requirements is AoA's Royal Base Hard (Lucemon X's IMD 3.0 isn't hard, it's long.) As none of the content requirements on Legendary Core require RKX, it can be a more wallet-friendly option for players.
+11. Divine Core
 	
 </details>
 
@@ -1027,6 +1028,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 	- Take note, Order of the Crimson Nexus is a deck that only contains AA Digimon, however does require 3 Cash Shop-exclusive SSS+ and all 3 AA F2P SSS+. On the other hand, both Power of Darkness and Strong Bonds only require 2 Cash Shop SSS+ and one F2P SSS+ (As well as, Strong Bond's SSS+ requirements are all AA Digimon)
 13. Order of the Eclipsed Genesis
 	- It is technically possible to skip from Vaccine Fighters to Order of the Eclipsed Genesis. Vaccine Fighters is a solid enough deck that, while not directly comparable to RBH's earliest balance (Mega-Omega), is still close enough due to the lack of RNG aspect. As a result, you could clear RBH successfully and obtain both Dexmon Shin and Itto Mode (as they require different items). The Solo Dungeon for the Bond alpha parts isn't difficult, especially when using BloomLordmon.
+14. Eternal Eclipse
 	
 </details>
 
@@ -1046,5 +1048,6 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 	- Identical stats with Aegis Vortex having a 5% Chance for a Skill Reset. Whatever is easier for you is the one you should aim for.
 7. The Sovereign Bulwark Series/Dragon Scale
 	- The Sovereign Bulwark series of decks is the overall recommendation as their final deck, Eternal Dominion, is the best Tank deck in the game. However, the series of decks doesn't actually surpass Dragon Scale in defensive ability until Iron Requiem (Abyss is an ultimately better alternative to Dragon Scale, but is defensively equal). Dragon Scale also has the notable downside of being locked behind one of the more expensive SSS+, while TSB series only has F2P SSS+ in it's requirements until Royal Crown.
+8. Supreme Bulwark
 
 </details>
