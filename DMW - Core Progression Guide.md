@@ -674,7 +674,7 @@ Questline Steps:
 11. Complete `Royal Base Covered with X-Programs` from Magnamon.
 	- In order to obtain the required Death-X Disks, you must complete the `[Daily] The World is a Mess` quest twice. Each reward box, when scanned, gives 5 Death-X Disks.
 
-> ### ⚠️ **Warning** - `Facing Yggdrasil` and `Death-Xmon, the Death-bringer` require completing the Royal Base \(Normal\) Dungeon.
+> ⚠️ **Warning** - `Facing Yggdrasil` and `Death-Xmon, the Death-bringer` require completing the Royal Base \(Normal\) Dungeon.
 
 12. Accept `Facing Yggdrasil` from Magnamon and enter the Royal Base (Normal) dungeon from \<Gatekeeper\> Gallantmon X. Complete by reaching the 3rd room (Yggdrasil's Room) of Royal Base (Normal) and talk to Alphamon.
 13. Accept `Death-Xmon, the Death-bringer` and defeat Death-X-mon. Complete the quest by talking to Gallantmon X outside.
