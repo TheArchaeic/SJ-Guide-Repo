@@ -433,12 +433,14 @@ Most bosses in the game follow a similar mechanical design, This is *not* 100% a
 
 Now that you're ready to progress further, open your Underworld Gear. You've now got 30 Days to acquire more permanent and worthwhile gear. Here are the best ways to make use of it:
 - [DPS Classes] (Optional but Recommended) Farm the Gizumon Lab Dungeon at Digimon Maze Entrance to enhance your second starter. For SK, this'll land you a usable Vaccine SSS.
+	- **Recommended Attribute:** Any
 	- **Recommended Gear:** Novice Starter Gear
  	- **Recommended Digivice:** Starter Digivice
 	- **Recommended Clothes:** Any
 	- **Recommended Deck:** The Chosen Kin [SK]/Main Characters of the Adventure [AA]/Rookie Ramparts [TA]
 	- You can craft Gizumon Lab passes with 100 Spare parts at the Gizumon NPC at Digimon Maze Entrance. Spare parts drop from any digimon at the Digimon Maze maps (Digimon Maze Entrance included)
 - Farm the solo dungeon Holy Beast Dungeon [Solo] - This dungeon has the 4 Holy Beast digimon as bosses. As all 4 bosses are NO, you should use the strongest digimon at your disposal.
+	- **Recommended Attribute:** Any
 	- **Recommended Gear:** Novice Starter Gear
  	- **Recommended Digivice:** Starter Digivice
 	- **Recommended Clothes:** Any
@@ -451,6 +453,7 @@ Now that you're ready to progress further, open your Underworld Gear. You've now
   		- You need 40 Flawless Crystals of Trace as material to upgrade your earring.
   		- You need 120 Thunder God's Lightning Crystals as material to upgrade your ring, necklace and earring.
 - (Optional, but recommended) Start running [Digimon Arena](https://wiki.digitalmasters.world/wiki/index.php/Digimon_Arena) Normal Difficulty (Colosseum/Colo)
+	- **Recommended Attribute:** Vaccine (Round 1 - 5, Round 7)/Data (Round 6)/Virus (Round 8 - 10)
   	- **Recommended Gear:** Novice Starter Gear
  	- **Recommended Digivice:** Starter Digivice
 	- **Recommended Clothes:** Any
@@ -488,6 +491,7 @@ Acquire your Digivice:
 		- It does not have a high drop rate from the boxes so you shouldn't rely on them too heavy.
 - True Digivice requires materials from three of the Tokyo-Odaiba dungeons: Tokyo Tower Observatory [Solo], Fuji TV Rooftop [Solo], and Venomous Vortex [Solo].
     - While the non-Solo dungeons exist, this guide **does not** recommend that you complete those for your digivice. It is a noticeable longer process that also requires you over-gear then come back due to the balancing on the non-Solo dungeons.
+	- **Recommended Attribute:** Virus (Tokyo Tower Observatory)/Vaccine (Fuji TV Rooftop/Venomous Vortex)
   	- **Recommended Gear:** Radiant Four Holy Beast Lv.5 Gear + Royal : X-Knight Bracelet/Underworld Gear Set
  	- **Recommended Digivice:** Starter Digivice
 	- **Recommended Clothes:** Any
@@ -505,6 +509,7 @@ Acquire your Digivice:
    - While Tanks don't benefit as much from D-Ark v1 to v5 compared to AA DPS, it is still a necessary step to obtain the Digizoid D-Ark and ChromeDigizoid D-Ark, the tank D-Ark upgrades.
 - For D-Ark Lv1 to Lv5, you must complete the Vajramon [Solo] dungeon and the Vikaralamon [Solo] dungeon.
     - While the non-Solo dungeons exist, this guide **does not** recommend that you complete those for your digivice. It is a noticeable longer process that also requires you over-gear then come back due to the balancing on the non-Solo dungeons.
+	- **Recommended Attribute:** Data
   	- **Recommended Gear:** Radiant Four Holy Beast Lv.5 Gear + Royal : X-Knight Bracelet/Underworld Gear Set
  	- **Recommended Digivice:** Starter Digivice
 	- **Recommended Clothes:** Any
@@ -517,6 +522,7 @@ Acquire your Digivice:
 ### Late-Early Game
 
 - Run [Digimon Arena Hero Mode](https://wiki.digitalmasters.world/wiki/index.php/Digimon_Arena#Round_Rewards_Colosseum_Hero_Mode/Extreme_Mode) (Colo Hero)
+	- **Recommended Attribute:** Vaccine (Round 1)/Data (Round 2, Round 4)/Virus (Round 3, Round 5)/Any (Round 6)
 	- **Recommended Gear:** Radiant Four Holy Beast Lv.5 Gear + Royal : X-Knight Bracelet/Underworld Gear Set
  	- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 	- **Recommended Clothes:** Any
@@ -549,6 +555,7 @@ Acquire your Digivice:
 
 
 - Farm [Boundaries of Yin and Yang](https://wiki.digitalmasters.world/wiki/index.php/Boundaries_of_Yin_and_Yang)/[Boundaries of Yin and Yang SSS](https://wiki.digitalmasters.world/wiki/index.php/Boundaries_of_Yin_and_Yang_(SSS)) (FDG/FDGSSS)
+	- **Recommended Attribute:** Data (Xuanwumon)/Vaccine (Zhuqiaomon)/Virus (Baihumon/Qinglongmon)
 	- **Recommended Gear:** Radiant Four Holy Beast Lv.5 Gear + Royal : X-Knight Bracelet/Underworld Gear Set
  	- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 	- **Recommended Clothes:** Any
@@ -583,22 +590,17 @@ Here on out, you have several tasks to progress:
 - Susanoomon Shin guide [here](https://wiki.digitalmasters.world/wiki/index.php/Advanced_Spirit_System). Keep in mind, you will also need base [Susanoomon](https://wiki.digitalmasters.world/wiki/index.php/Guide:Susanoomon) as well.
 	- Susanoomon Shin requires 42 Cosmic Souls, which drop from the Susanoomon (Shin) enemy summoned from Supreme Evolution Summon V1 Cards.
 		- Shopping Mall dungeon gives 6, requiring a total of 7 successful runs.
+		- Shopping Mall stat recommendations can be found under the AA DPS SSS+ section below.
   	- You will also need 2 Spirit of the Solar and 2 Spirit of the Lunar.
   		- Spirit of the Solar can be acquired by sacrificing Solar-MagnaGarurumon at the Susanoomon (Shin) NPC in DATS. In order to acquire Solar-MagnaGarurumon, you must sacrifice one of the H and B versions of the Spirits of Light, Thunder, Darkness, Water, and Steel at the Susanoomon (Shin) NPC at DATS.
   		- Spirit of the Lunar can be acquired by sacrificing Lunar-KaiserGreymon at the Susanoomon (Shin) NPC in DATS. In order to acquire Lunar-KaiserGreymon, you must sacrifice one of the H and B versions of the Spirits of Fire, Wind, Ice, Wood, and Earth at the Susanoomon (Shin) NPC at DATS.
-- Fanglongmon Shin guide located [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:Fanglongmon_(Shin)). Keep in mind, akin to Susanoomon Shin, you will need base Fanglongmon as well.
-	- Fanglongmon Shin requires 35 Dragon Blood, which drops from the Fanglongmon (Shin) enemy summoned from Supreme Evolution Summon V2 Cards.
-		- Shopping Mall dungeon gives 5, requiring a total of 7 successful runs.
-		- Due to being able to collect cards from Shopping Mall, it is possible to get Fanglongmon Shin before getting Alter-B
- 	- You also need 30 Fanronkou, which are obtained from Fanglongmon Dungeon/Fanglongmon Dungeon SSS.
-  	- You also need one core of each of the Four Holy Beasts: Qinglongmon Core, Zhuqiaomon Core, Baihumon Core, and Xuanwumon Core. They can all be crafted at the UlforceVeedramon Future Mode NPC at DATS.
-  		- In order to craft the core, you need to sacrifice 11 of each respective Holy Beast at the Fanglongmon (Shin) NPC at DATS for 11 Core Fragments, combined with 25 (or, in the case of Qinglongmon, 50) of each Holy Beasts' respective crystal from their respective dungeons.
-  	 		- Xuanwumon: Jack Frost of Water Crystal. This is obtained from the Scar of Water Crystal [Hard]/SSS dungeon.
-  	   		- Zhuqiaomon: Uprising Infernal Flame Crystal. This is obtained from the Uprising Flame [Hard]/SSS dungeon.
-  	     	- Baihumon: Flawless Crystal of Trace. This is obtained from the Trace of Black Steel [Hard]/SSS dungeon.
-  	      	- Qinglongmon: Thunder God's Lightning Crystal. This is obtained from the Descending Thunder God [Hard]/SSS dungeon.
 - Omegamon Alter-B guide located [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:Omegamon_Alter-B). If you obtained the Omega deck earlier on, you should have the requisite digimon, Omegamon Alter-S.
 	- Collecting the components for the Alpha part (Sample A) requires you to clear the [Berserk Arena](https://wiki.digitalmasters.world/wiki/index.php/Berserk_Arena) dungeon.
+		- **Recommended Attribute:** Vaccine (Omegamon Alter-S)/Data (Omegamon Zwart)
+		- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
+ 		- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
+		- **Recommended Clothes:** Any
+ 		- **Recommended Deck:** Axiom Trinity [SK]/Vaccine Fighters [AA]/'Brick Wall/Aegis of the Divide' [TA]
 		- Unlike most Dungeons, it requires 2 tanks and 2 dps. You will be fighting two bosses at the same time: Omegamon Alter-S and Omegamon Zwart.
 		- 1 DPS and 1 Tank should be Vaccine. The other DPS and Tank should be Data. The Vaccine DPS and Tank will take on Alter-S, the Data DPS and Tank will take on Zwart.
 		- The Bosses are linked to a limited extent. Every 20%, starting at 80%, the bosses will summon a minion and give a debuff onto the Tank and DPS that increases the damage they take and reflects any damage they do on the boss back onto them. In order to dispel the debuff, the **other side** must kill their minion.
@@ -608,6 +610,18 @@ Here on out, you have several tasks to progress:
   	 		- It is highly recommended to obtain Susanoomon Shin before attempting Eosmon. It can summon small NPCs that require an AoE to clear out before they do big damage (and potentially kill) you.
   	   		- 'The Berserker - 1' is also a repeatable quest, if you somehow lose your beta part.
 	 	- 'The Berserker - 2' requires 200 kills of the Minato City mobs for the "Black Digitron" drop. This quest is not repeatable.
+- Fanglongmon Shin guide located [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:Fanglongmon_(Shin)). Keep in mind, akin to Susanoomon Shin, you will need base Fanglongmon as well.
+	- Fanglongmon Shin requires 35 Dragon Blood, which drops from the Fanglongmon (Shin) enemy summoned from Supreme Evolution Summon V2 Cards.
+		- Shopping Mall dungeon gives 5, requiring a total of 7 successful runs.
+		- Shopping Mall stat recommendations can be found under the AA DPS SSS+ section below.
+		- Due to being able to collect cards from Shopping Mall, it is possible to get Fanglongmon Shin before getting Alter-B
+ 	- You also need 30 Fanronkou, which are obtained from Fanglongmon Dungeon/Fanglongmon Dungeon SSS.
+  	- You also need one core of each of the Four Holy Beasts: Qinglongmon Core, Zhuqiaomon Core, Baihumon Core, and Xuanwumon Core. They can all be crafted at the UlforceVeedramon Future Mode NPC at DATS.
+  		- In order to craft the core, you need to sacrifice 11 of each respective Holy Beast at the Fanglongmon (Shin) NPC at DATS for 11 Core Fragments, combined with 25 (or, in the case of Qinglongmon, 50) of each Holy Beasts' respective crystal from their respective dungeons.
+  	 		- Xuanwumon: Jack Frost of Water Crystal. This is obtained from the Scar of Water Crystal [Hard]/SSS dungeon.
+  	   		- Zhuqiaomon: Uprising Infernal Flame Crystal. This is obtained from the Uprising Flame [Hard]/SSS dungeon.
+  	     	- Baihumon: Flawless Crystal of Trace. This is obtained from the Trace of Black Steel [Hard]/SSS dungeon.
+  	      	- Qinglongmon: Thunder God's Lightning Crystal. This is obtained from the Descending Thunder God [Hard]/SSS dungeon.
 
 </details>
 <details>
@@ -615,9 +629,19 @@ Here on out, you have several tasks to progress:
 
 - **Recommended order: BloomLordmon -> DarknessBagramon/Shoutmon X7 -> Omegamon X**
 - BloomLordmon (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:BloomLordmon)) requires running the solo dungeon, [Shopping Mall](https://wiki.digitalmasters.world/wiki/index.php/Shopping_Mall), a minimum of 15 successful times as well as leveling and sacrificing 40 Palmon (Original) at the BloomLordmon NPC in DATS. Make note, BloomLordmon can drop up to 3 eggs per successful run.
+	- **Recommended Attribute:** Data
+	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
+ 	- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
+	- **Recommended Clothes:** Any
+ 	- **Recommended Deck:** Forsaken Strain [SK]/Dimensional Pantheon [AA]/'Brick Wall/Aegis of the Divide' [TA]
 - After obtaining BloomLordmon, run the 4-player dungeon [Bagramon's Domain](https://wiki.digitalmasters.world/wiki/index.php/Bagramon%27s_Domain) for DarknessBagramon (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:DarknessBagramon)) as your Virus SSS+ and Shoutmon X7 (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:Shoutmon_X7)) as your Data SSS+. Similar to BloomLordmon, you will need at least 15 successful runs. **You will need a tank.**
 	- For X7, you will need at least 10 copies of each component digimon for X7 (Shoutmon, Greymon (C) and Mailbirdramon) as well as all the digimon required for X5 for the X7 quest itself.
  		- The ten copies can be sacrificed into Souls at the Shoutmon X7 NPC at DATS. Once you've completed the X7 questline, you'll be able to complete a daily at OmegaShoutmon NPC in D-Terminal. You will need one of each soul to complete the daily, which will grant you a 'Burning Rocker' item. You will need 10, combined with the 15 Divine Aura, to make the Shoutmon X7 items.
+	- **Recommended Attribute:** Vaccine
+	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
+ 	- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
+	- **Recommended Clothes:** Any
+ 	- **Recommended Deck:** Axiom Trinity [SK]/Vaccine Fighters [AA]/'Brick Wall/Aegis of the Divide' [TA]
 
 </details>
 <details>
@@ -627,12 +651,21 @@ Here on out, you have several tasks to progress:
 - Unlike AA DPS or SK DPS, Tank SSS+ aren't required for later content. While they make content easier/faster, they are not required for actually doing the content.
 	- That said, they do all have increased damage compared to SSS Tanks, which can be helpful in speeding up runs or clearing tight DPS checks.
 - BlackShoutmon X7 (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:BlackShoutmon_X7)) requires only a single item obtained from GreenZone (EX).
-	- Unlike most other dungeons in the game, this is a single-player Tank only dungeon. You will need to use Shoutmon DX, otherwise you will get one-shot guaranteed.
-	- It is effectively a Tank Skill Check. If you're bad at tanking, this dungeon will teach you to be better.
+	- Unlike most other dungeons in the game, this is a single-player Tank only dungeon. It is effectively a Tank Skill Check where you must survive until the boss has exhausted all of its mechanics, becoming killable at the end. If you're bad at tanking, this dungeon will teach you to be better.
+	- **Required Digimon:** Shoutmon DX
+	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
+ 	- **Recommended Digivice:** D-Ark v5
+	- **Recommended Clothes:** Any
+ 	- **Recommended Deck:** 'Brick Wall/Aegis of the Divide'
 - Lucemon Satan Mode (Shin) requires the Dark Data item, obtained by completing a quest from Culumon which requires you to kill the boss of Mysterious Underground [TA], as well as 6 Sin items.
-	- Mysterious Underground [TA] is accessible at the GulusGammamon NPC in D-Terminal. Just like GreenZone (EX), it is a "tank check" dungeon that requires a specific digimon: CosmicSusanoomon.
+	- Mysterious Underground [TA] is accessible at the GulusGammamon NPC in D-Terminal. Just like GreenZone (EX), it is a "tank check" dungeon.
+		- **Required Digimon:** CosmicSusanoomon
+		- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
+ 		- **Recommended Digivice:** D-Ark v5
+		- **Recommended Clothes:** Any
+ 		- **Recommended Deck:** 'Brick Wall/Aegis of the Divide'
  	- Each Sin can be obtained by hatching one of the other remaining Demon Lord digimon and sacrificing them at the Lucemon Falldown Mode NPC in DATS.
-- CosmicSusanoomon (Shin) guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:BlackShoutmonX7).
+- CosmicSusanoomon (Shin) guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:CosmicSusanoomon_(Shin)).
 	- In order to make CosmicSusanoomon (Shin), you need one Spirit of the Lunar and one Spirit of the Solar.
  		- Spirit of the Solar can be acquired by sacrificing Solar-MagnaGarurumon at the Susanoomon (Shin) NPC in DATS. In order to acquire Solar-MagnaGarurumon, you must sacrifice one of the H and B versions of the Spirits of Light, Thunder, Darkness, Water, and Steel at the Susanoomon (Shin) NPC at DATS>.
   		- Spirit of the Lunar can be acquired by sacrificing Lunar-KaiserGreymon at the Susanoomon (Shin) NPC in DATS. In order to acquire Lunar-KaiserGreymon, you must sacrifice one of the H and B versions of the Spirits of Fire, Wind, Ice, Wood, and Earth at the Susanoomon (Shin) NPC at DATS>.
@@ -674,7 +707,12 @@ Questline Steps:
 11. Complete `Royal Base Covered with X-Programs` from Magnamon.
 	- In order to obtain the required Death-X Disks, you must complete the `[Daily] The World is a Mess` quest twice. Each reward box, when scanned, gives 5 Death-X Disks.
 
-> ⚠️ **Warning** - `Facing Yggdrasil` and `Death-Xmon, the Death-bringer` require completing the Royal Base \(Normal\) Dungeon.
+> ⚠️ **Warning** - `Facing Yggdrasil` and `Death-Xmon, the Death-bringer` require completing the Royal Base \(Normal\) Dungeon. If you've followed this guide up to this point, you are more than prepared to complete Royal Base (Normal).
+> **Recommended Attribute:** Vaccine
+> **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
+> **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
+> **Recommended Clothes:** Any
+> **Recommended Deck:** Forsaken Strain [SK]/Dimensional Pantheon [AA]/'Brick Wall/Aegis of the Divide' [TA]
 
 12. Accept `Facing Yggdrasil` from Magnamon and enter the Royal Base (Normal) dungeon from \<Gatekeeper\> Gallantmon X. Complete by reaching the 3rd room (Yggdrasil's Room) of Royal Base (Normal) and talk to Alphamon.
 13. Accept `Death-Xmon, the Death-bringer` and defeat Death-X-mon. Complete the quest by talking to Gallantmon X outside.
@@ -682,6 +720,9 @@ Questline Steps:
 	- In order to complete the quest, you must acquire 10 Yggdrasil's Records from Royal Base (Normal) or buy from the player market. Upon completion of the quest, you will receive 10 Records as a reward.
 15. Complete the `Strength to Survive` quest from Gallantmon X once.
 	- This quest is repeatable, but is not necessary to complete more than once.
+
+Upon completing `Strength to Survive`, you will still need 
+
 </details>
 
 ### Acquire proper Clothing
@@ -690,6 +731,7 @@ Questline Steps:
 <summary>For SK DPS</summary>
 
 - The majority of your clothing (5 out of 6 pieces) comes from the GreenZone NightSky guild dungeon. It has an 8 player capacity, but can only be done with guild members.
+	- **Recommended Attribute:** Virus
 	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
  	- **Recommended Digivice:** Royal Digivice [SK]/D-Ark v1 [AA/Tank]
 	- **Recommended Clothes:** Any
@@ -737,6 +779,7 @@ Questline Steps:
 <summary>For Tanks</summary>
 
 - The majority of your clothing (5 out of 6 pieces) comes from the Burning Battle Field dungeon.
+	- Burning Battle Field stat recommendations can be found in the AA DPS/Tank Digivice Upgrade section below.
     - You will need the Digital Hazard Cap, Digital Hazard Cape, Digital Hazard Shirt, Digital Hazard Pants, and Digital Hazard Gloves.
     - When these 5 pieces are worn together, you gain a set bonus:
         - Damage Reduction 1% per 5000 DE
@@ -761,7 +804,8 @@ As a general notice, by this point in your progression, you should start working
 	- AA DPS - AT/AT
 	- Tank - DE/DE
 	- While it is tempting to upgrade any Goggles you get just to fill the spot, it is **Highly Recommended** you do not do so. It is an expensive (and, if farmed, time consuming) endeavor to upgrade your Goggles. You will either cripple your damage potential or lose out on defensive potential, making you weaker than expected on later content.
-- Upgrade Materials can be dropped from their respective named maps or from their respective raid boss on the Forest Area (Tour) map accessible from the Dukemon NPC at the Forest Area map.
+- Digimon data upgrade materials (Ex. Bancho Data) can be dropped from their respective raid boss on the Forest Area (Tour) map accessible from the Dukemon NPC at the Forest Area map
+- Essence upgrade materials can be dropped from their respective named maps.
 	- Wasteland Essence - Wasteland Area/Wasteland Area (Night)
 	- Cloud Essence - Cloud Area
 	- Forest Essence - Forest Area
@@ -776,6 +820,7 @@ As a general notice, by this point in your progression, you should start working
 
 - Once you've acquired the True Digivice and have all 3 SSS+, you can start doing the True Digivice (Advanced) grind.
     - You will need to run the Path of Bravery, Path of Friendship and Venomous Vortex (Hard) dungeons. These dungeons all require a tank.
+		- **Recommended Attribute:** Data (Path of Bravery)/Virus (Path of Friendship)/Vaccine (Venomous Vortex [Hard]) 
 		- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
  		- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 		- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Any [Tank]
@@ -800,6 +845,7 @@ As a general notice, by this point in your progression, you should start working
 - After acquiring the D-Ark Lv5 [AA DPS: And acquiring your VA SSS+], you'll be well equipped enough to take on the Digital Area dungeons for the Rage and Uncontrollable Rage D-Ark upgrades. These dungeons all require a tank.
     - Just like Vajra Hard and Vika Hard, they drop Character Bound and non-Character Bound materials per successful clear.
     - [Burning Battle Field](https://wiki.digitalmasters.world/wiki/index.php/Burning_Battle_Field)
+		- **Recommended Attribute:** Vaccine
 		- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
  		- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 		- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Any [Tank]
@@ -807,6 +853,7 @@ As a general notice, by this point in your progression, you should start working
         - AA DPS - You will need 300 total materials for both upgrades. If you keep and convert the non-CB items, you only have to run the dungeon 60 total times. If you choose to sell the non-CB items, you will need 100 total dungeon runs.
         - Tank - You will need 150 total materials for both upgrades. If you keep and convert the non-CB items, you only have to run the dungeon 30 total times. If you choose to sell the non-CB items, you will need 50 total dungeon runs.
     - [Chaotic Battle Field](https://wiki.digitalmasters.world/wiki/index.php/Chaotic_Battle_Field)
+		- **Recommended Attribute:** Vaccine
 		- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
  		- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 		- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Any [Tank]
@@ -814,6 +861,7 @@ As a general notice, by this point in your progression, you should start working
         - AA DPS - You will need 150 total materials for both upgrades. If you keep and convert the non-CB items, you only have to run the dungeon 30 total times. If you choose to sell the non-CB items, you will need 50 total dungeon runs.
         - Tank - You will need 300 total materials for both upgrades. If you keep and convert the non-CB items, you only have to run the dungeon 60 total times. If you choose to sell the non-CB items, you will need 100 total dungeon runs.
     - [Final Battle](https://wiki.digitalmasters.world/wiki/index.php/Final_Battle)
+		- **Recommended Attribute:** Vaccine
 		- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
  		- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 		- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Any [Tank]
@@ -830,6 +878,7 @@ As a general notice, by this point in your progression, you should start working
 ### Post-Clothing/Second Tier-Digivice Tasks
 
 - Run [Digimon Arena Extreme Mode](https://wiki.digitalmasters.world/wiki/index.php/Digimon_Arena#Round_Rewards_Colosseum_Hero_Mode/Extreme_Mode) (Colo EX)
+	- **Recommended Attribute:** Vaccine (Round 1)/Data (Round 2, Round 4)/Virus (Round 3, Round 5)/Any (Round 6)
 	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet + Tamer's Goggles
 	- **Recommended Digivice:** True Digivice [SK]/D-Ark v5 [AA/Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Any [Tank]
@@ -848,6 +897,7 @@ As a general notice, by this point in your progression, you should start working
 		- Susanoomon can use a giant split circle on one of the DPS.
 
 - [Royal Base [Hard]](https://wiki.digitalmasters.world/wiki/index.php/Royal_Base_(Hard)) (RBH)
+	- **Recommended Attribute:** Virus (Room 1)/Vaccine (Room 2, Room 3 Dexmon)/Data (Room 3 Alphamon Ouryuken)
 	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet + Tamer's Goggles
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -917,6 +967,7 @@ As a general notice, by this point in your progression, you should start working
 As you are officially in Spiral content, you should ensure (if you haven't already) that you've started on your Spiral KeyRing for your class, which is craftable at the Tai NPC in DATS. Each Spiral Dungeon (with exception to Void Space [Hard]) provides you the materials to further upgrade your Spiral KeyRing, culminating at KeyRing Lv.10.
 
 - [Marine Dragon Domain](https://wiki.digitalmasters.world/wiki/index.php/Marine_Dragon_Domain) (MDG)
+	- **Recommended Attribute:** Virus
 	- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Ultimate : Yggdrasil Bracelet [Journey] + Tamer's Goggles + KeyRing Lv.1
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -933,6 +984,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- 50 for Void DigiAura 
 	- You can craft passes for MDG by using 200 Marine Essence at the WarGreymon NPC at the Forest of the Beginning. Marine Essence is dropped by any mob on the Forest of the Beginning map of Spiral Mountain.
 - [Front Yard of Marionette Mansion](https://wiki.digitalmasters.world/wiki/index.php/Front_Yard_of_Marionette_Mansion) (PDG)
+	- **Recommended Attribute:** Vaccine
 	- **Recommended Gear:** Ring of the Marine Dragon + Fanglongmon's Ultimate Ancient Gear [Journey] + Ultimate : Yggdrasil Bracelet [Journey] + Complete Tamer's Goggles + KeyRing Lv.3
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -948,6 +1000,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- 50 for Void DigiAura 
 	- You can craft passes for PDG by using 200 Floras Essence at the Hikari NPC at the Forest of the Marionette. Floras Essence is dropped by any mob on the Forest of the Marionette map of Spiral Mountain.
 - [Back of the Empire](https://wiki.digitalmasters.world/wiki/index.php/Back_of_the_Empire) (Mugen DG)
+	- **Recommended Attribute:** Vaccine
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Fanglongmon's Ultimate Ancient Earring [Journey] + Ultimate : Yggdrasil Bracelet [Journey] + Complete Tamer's Goggles + KeyRing Lv.5
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -962,6 +1015,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- 50 for Void DigiAura 
 	- You can craft passes for Mugen DG by using 200 Metal Essence at the Andromon NPC at the Underground City. Metal Essence is dropped by any mob on the Metal Empire and Underground City maps of Spiral Mountain.
 - [Stage Of Clown](https://wiki.digitalmasters.world/wiki/index.php/Stage_Of_Clown) (Pied DG)
+	- **Recommended Attribute:** Any
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Ultimate : Yggdrasil Bracelet [Journey] + Complete Tamer's Goggles + KeyRing Lv.7
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -974,16 +1028,53 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- 50 for Void Digivice
       	- 50 for Void DigiAura 
     - You can craft passes for Pied DG by using 200 Nightmare Essence at the Angewomon NPC at the Top of a Nightmare map. Nightmare Essence is dropped by any mob on the Top of a Nightmare map of Spiral Mountain.
- - [Odaiba Park](https://wiki.digitalmasters.world/wiki/index.php/Odaiba_Park)
-	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.7
-	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
-	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
-	- **Recommended Deck:** 'Royal Knights X/Demon Lord X' [SK]/'Power of Darkness/Strong Bonds/Order of the Crimson Nexus' [AA]/'TSB: Abyss/Dragon Scale' [TA]
-    - Odaiba Park is the unlock dungeon for Omegamon Merciful Mode.
 
 # End Game
 
+> [!IMPORTANT]  
+> While the acquisition of U rank digimon is listed above further content progression, they are **not** required to meet minimal damage standards until Royal Knight's Dominion [Hard]. However, they are stronger than SSS+ and will speed up runs and lessen damage requirements.  
+> For Tanks, U digimon simply dish out *even more* damage than SSS+ Tank Digimon. This still does not put them on par with DPS digimon in terms of numbers, but they are worth investing in if you'd like to make your DPS' job easier.
+
+<details>
+<summary>**Acquire the F2P U Digimon**</summary>
+
+Omegamon X (Awaken):
+- To Start the Omegamon X (Awaken) questline, Agumon (Classic) and Gabumon must be leveled to **140**.
+	- If you haven't already, accept the `A new friend?` quest from your digivice. Follow the questline to unlock the System World maps. Only the quests on those maps and certain EXP crystals will give digimon at lv120 or above exp.
+- Once both Agumon (Classic) and Gabumon have been leveled to 140, take each to Culumon and complete the `Awakened Power [Courage]` and `Awakened Power [Friendship]` quests respectively. After these quests are completed follow along the questline:
+	- `Legendary Knight` -> `Tales of a Knight I` -> `Tales of a Knight II` -> `Tracks` -> `Mysterious Digimon` -> `Friend or Foe?` -> `Knight in Red` -> `The truth` -> `Infinite Danger`
+	- In order to complete `Infinite Danger`. you must acquire a Death-X-mon's Core which can be obtained by completing one of the three Death-X-mon Sealing Ground dungeons accessible at the GulusGammamon NPC in DATS.
+		- **Required Digimon:** Omegamon X
+		- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.9
+		- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
+		- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
+		- **Recommended Deck:** 'Royal Knights X/Demon Lord X' [SK]/'Power of Darkness/Strong Bonds/Order of the Crimson Nexus' [AA]/'TSB: Crown' [TA]
+- Upon clearing the questline, return to the Omegamon NPC at DATS who will have 3 new quests for you: `[Daily] Royal Mission`, `[Weekly] Royal Challenge`, `Data of the Royal Knights`
+	- `[Daily] Royal Mission` requires 2 clears of the [Odaiba Park](https://wiki.digitalmasters.world/wiki/index.php/Odaiba_Park) dungeon. You are rewarded with 1 Omegamon's Approval.
+		- **Recommended Attribute:** Virus [MetalGarurumon (Shin)]/Data [WarGreymon (Shin)/Omegamon Merciful Mode)
+		- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.9
+		- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
+		- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
+		- **Recommended Deck:** 'Royal Knights X/Demon Lord X' [SK]/'Power of Darkness/Strong Bonds/Order of the Crimson Nexus' [AA]/'TSB: Abyss/Dragon Scale' [TA]
+	- `[Weekly] Royal Challenge` requires 1 Death-X-mon's Core. Upon completion, you are rewarded with 1 Omegamon's True Core
+	- `Data of the Royal Knights` is a prerequisite quest to unlock four more quests that correspond with the following Digimon: Alphamon, Ouryumon, Jesmon and Gankoomon.
+		- In order to complete `Data of the Royal Knights [Alphamon]`, you must bring a Lv130 Dorumon[Raptordramon] to Omegamon with Alphamon Ouryuken unlocked. You will receive Data Fragment [Alphamon].
+		- In order to complete `Data of the Royal Knights [Ouryumon]`, you must bring a Lv130 Ryudamon to Omegamon with Alphamon Ouryuken unlocked. You will receive Data Fragment [Ouryumon].
+		- In order to complete `Data of the Royal Knights [Jesmon]`, you must bring a Lv130 Hackmon to Omegamon with Jesmon unlocked. You will receive Data Fragment [Jesmon].
+		- In order to complete `Data of the Royal Knights [Gankoomon]`, you must bring a Lv130 DemiMeramon to Omegamon with Gankoomon unlocked. You will receive Data Fragment [Gankoomon].
+- In order to craft Omegamon X (Awaken)'s Evolution Item Box, you need the following items:
+	- 2 Omegamon's True Core
+	- 7 Omegamon's Approval
+	- 4000 X-Antibody Factor Fragments
+		- These can be acquired by killing mobs in Versandi Terminal.
+	- 1 Data Fragment [Alphamon]
+	- 1 Data Fragment [Ouryumon]
+	- 1 Data Fragment [Jesmon]
+	- 1 Data Fragment [Gankoomon]
+</details>
+
 - [Void Space](https://wiki.digitalmasters.world/wiki/index.php/Void_Space_Dungeon)
+	- **Recommended Attribute:** Any
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.9
 	- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
@@ -1000,12 +1091,13 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- 50 for Void DigiAura
 	- **Notice:** Corrupted Gear starts at 100% Digitary Power and reaches a maximum of 130% Digitary Power. This amount can only increase from two types of items: Dark Power Stones and Void Power Stones. Both Power Stones can drop from the "Unsealed Box of Absolute Nothingness", while Dark Power Stones have a rare chance of dropping from the earlier Spiral dungeons.
 - [Fanglongmon Dungeon (Hard)](https://wiki.digitalmasters.world/wiki/index.php/Fanglongmon_Dungeon_(Hard)) (FDGH)
+	- **Recommended Attribute:** Virus
 	- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Corrupted Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.10
 	- **Recommended Digivice:** Void Digivice
 	- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
 	- **Recommended Deck:** Legendary Core [SK]/Order of the Eclipsed Genesis [AA]/TSB: Crown [TA]
- 	- In order to create a maxed out set of Fanglongmon's Shining Clothes, you need 600 Shining Fanronkou from this dungeon (amongst other items)
-  		- **Note A: You will need to upgrade each piece of clothing. Each clothing pieces costs 100 Shining Fanronkou to upgrade, for a total of 600.**
+ 	- In order to create a maxed out set of Fanglongmon's Shining Clothes, you need 600 Shining Fanronkou from this dungeon (amongst other items).
+  		- **Note A: You will need to upgrade each piece of clothing. Each clothing pieces costs 100 Shining Fanronkou to upgrade, for a total of 600 to upgrade an entire set.**
     	- **Note B: If you complete the milestones for Fanglongmon Dungeon [Hard] (50, 100, 150, 200, 250, 300, 350, 400), you obtain a total bonus of 200 Shining Fanronkou. This reduces the amount of necessary runs for your first set of clothes to 400.**
      	- Lv.2 Upgrade: 10 Shining Fanronkou
       	- Lv.3 Upgrade: 15 Shining Fanronkou
@@ -1013,18 +1105,33 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
       	- Lv.5 Upgrade: 25 Shining Fanronkou
      	- Class Upgrade: 32 Shining Fanronkou
  - [Void Space \[Hard\]](https://wiki.digitalmasters.world/wiki/index.php/Void_Space_Dungeon)
+	- **Recommended Attribute:** Any
 	- **Recommended Gear:** Ring of the Marine Dragon + Corrupted Necklace of the Wooden Puppet + Corrupted Earring of the Metallic Beast + Corrupted Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.10
 	- **Recommended Digivice:** Void Digivice
 	- **Recommended Clothes:** Fanglongmon's Shining Clothes Set [Class Upgrade]
 	- **Recommended Deck:** Legendary Core [SK]/Order of the Eclipsed Genesis [AA]/TSB: Eternal Domninion [TA]
  	- Unlike most dungeons, Void Space [Hard] tickets are consumed **upon clear** rather than upon entry.
-  	- In order to get a fully upgraded set of Void DigiAura, you need 200 Void Energy.
+  	- In order to get a fully upgraded Void DigiAura, you need 200 Void Energy.
    		- **Note: If you complete the Milestones of Void Space [Hard] (30, 50, 70, 100, 150), you will get a total bonus of 50 Void Energy, reducing the amount of necessary runs for your first Void DigiAura to 150 instead of 200.**
    		- Lv.2: 30 Void Energy
    		- Lv.3: 30 Void Energy
    		- Lv.4: 30 Void Energy
    		- Lv.5: 30 Void Energy
      	- Class Upgrade: 80 Void Energy
+- [Royal Knight's Dominion \[Hard\]](https://wiki.digitalmasters.world/wiki/index.php/Royal_Knight%27s_Dominion)
+	- **Recommended Attribute:** Any
+	- **Recommended Gear:** Corrupted Ring of the Marine Dragon + Corrupted Necklace of the Wooden Puppet + Corrupted Earring of the Metallic Beast + Corrupted Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.10 + Void DigiAura [Class Upgrade]
+	- **Recommended Digivice:** Void Digivice
+	- **Recommended Clothes:** Fanglongmon's Shining Clothes Set [Class Upgrade]
+	- **Recommended Deck:** Legendary Core [SK]/Order of the Eclipsed Genesis [AA]/TSB: Eternal Domninion [TA]
+ 	- Similar to Void Space [Hard], Royal Knight's Dominion [Hard] tickets are consumed **upon clear** rather than upon entry.
+  	- In order to get a XAI Device Ver. Digital Monster X,  you need 200 Void Energy.
+   		- **Note: If you complete the Milestones of Royal Knight's Dominion [Hard] (10, 20, 40, 60, 80), you will get a total bonus of 20 Royal X-Antibody, reducing the amount of necessary runs for your first XAI Device Ver. Digital Monster X to 80 instead of 100.**
+   		- Ver. I: 5 Royal X-Antibody
+   		- Ver. II: 10 Royal X-Antibody
+   		- Ver. III: 20 Royal X-Antibody
+		- Ver. IV: 25 Royal X-Antibody
+     	- Ver. Digital Monster X Class Upgrade: 40 Royal X-Antibody
 
 # Deck System Guideline
 
@@ -1055,7 +1162,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 
 1. **\<Early Game Requirement>** Main Characters of the Adventure
 2. So cute
-	- Despite being a weaker deck, this deck should only be aimed for if it is possible for you to get a Kudamon egg. Due to Kudamon being a cash shop-exclusive digiegg (Outside of the Shadow Labyrinth craft), this deck is not that accessible.
+	- Despite being a weaker deck, this deck should only be aimed for if it is possible for you to get a Kudamon egg. Due to Kudamon being a cash shop-exclusive digiegg (Outside of the Shadow Labyrinth craft and events), this deck is not that accessible.
 3. Four Holy Beasts
 4. Fallen and Chosen Megas
 	- While the Critical Damage increase is less than Four Holy Beasts, the Attack Speed increase makes up for it. It's only listed later due to the deck being (arguably) harder to obtain. (4 Farmable eggs vs 6 bm items, with one being cash shop-exclusive)
