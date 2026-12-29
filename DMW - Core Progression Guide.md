@@ -11,9 +11,9 @@ Important Notes Before Reading:
 
 ## Pre-Early Game: Picking Your Class
 
-You've just loaded up DMW, or Digital Masters World, having created an account on the website: https://digitalmasters.world/ However, you encounter a problem: You don't know what you're doing! For some of you, this is an entirely new branch of DMO that seems entirely unfamiliar. For others, its your first digimon MMO experience and you're utterly lost.
+You've just loaded up DMW, or Digital Masters World, having created an account on the website: https://digitalmasters.world/ However, you encounter a problem: You don't know what you're doing! For some of you, this is an entirely new branch of DMO that seems very unfamiliar. For others, it's your first digimon MMO experience and you're utterly lost.
 
-As partially mentioned above, DMW introduces a rudimentary **Class System**. All Digimon ranked SS+ or above are given one of 4 classes: Skill DPS (SK), Auto Attack DPS (AA), Tank (TA) and Support (SUP). 
+As partially mentioned above, DMW introduces a rudimentary **Class System**. All Digimon ranked SS+ or above are given one of 4 classes: Skill DPS (SK), Auto Attack DPS (AA), Tank (TA) and Support (SUP).
 - <img width="49" height="30" alt="SK_Icon" src="https://github.com/user-attachments/assets/852d4871-6c4f-4e8e-9332-8374a4f2fac6" align="center"/> - Skill DPS mainly use Skills to dish out damage
 - <img width="49" height="30" alt="AAA" src="https://github.com/user-attachments/assets/5a4975dd-2c82-493c-844c-8b139328539c" align="center" /> - Auto Attack DPS use mainly auto attacks to dish out damage
 - <img width="49" height="30" alt="Tank_Icon" src="https://github.com/user-attachments/assets/6d41ce19-dbca-4190-b797-83518ca244a2" align="center"/> - Tanks have high HP pools and high Defense to take the heavy hits mid to endgame bosses dish out. Conversely, they dish out much less damage compared to DPS classes.
