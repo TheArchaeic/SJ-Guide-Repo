@@ -641,14 +641,45 @@ Here on out, you have several tasks to progress:
 
 <details>
 <summary>Omegamon X Acquisition</summary>
+
 **Note: Due to Omegamon X (Awaken) being a requisite part of the current best decks (Datestamp: 12/28/2026), OX gets its own dedicated subsection to unlock it as all three classes must obtain it at some point.**
 
 **Questline Requirements:**
 - Tamer Lv99
-- Agumon (Classic) Lv99 w/ WarGreymon X unlocked.
+- Agumon (Classic) Lv99 w/ WarGreymon X unlocked
 
 Questline Steps:
-1. Accept "Royal Knight's Call" from Culumon. Complete by talking to Magnamon in Versandi Terminal
+1. Accept `Royal Knight's Call` from Culumon. Complete by talking to Magnamon in Versandi Terminal.
+	- You must use Agumon (Classic) to accept the quest from Culumon.
+2. Complete `A Matter of Project Ark` from Magnamon.
+	- This gives you access to the `Magnamon's Order`, `Magnamon's Order [S]` and `[Daily] Anti-Heterogen` quests.
+3. Complete `Restarting Project Ark` from Magnamon.
+	- In order to obtain the required Anti-Heterogen Vouchers, you must complete the `[Daily] Anti-Heterogen` quest twice. Each reward box, when scanned, gives 5 Anti-Heterogen Vouchers. 	 
+4. Accept `Nothing has Changed` from Magnamon. Complete by talking to \<Royal Knights\> Gallantmon X
+5. Accept `A Friend on the Other Side` from Gallantmon X. Complete by killing the (Jogress Quest) Gallantmon on the hill and turn in at Magnamon.
+6. Complete `Digimons that Turned Bizzare` from Magnamon.
+	- To summon Okuwamon, you must kill 20 Kunemon to summon Kuwagamon, then you must kill 15 Kuwagamon to summon Okuwamon.
+		- If any Kuwagamon are alive, you will not be able to summon any more Kuwagamon.
+	- This gives you access to the `[Daily] A Total Stranger` quest.
+7. Complete `Monster of Endless Evolution` from Magnamon.
+	- In order to obtain the required X-Evolution Disks, you must complete the `[Daily] A Total Stranger]` quest twice. Each reward box, when scanned, gives 5 X-Evolution Disks.
+		- In order to summon Dorugamon, you must kill 20 Dorumon.
+		- In order to summon DoruGreymon, you must kill 15 Dorugamon.
+		- If there are living Dorugamon or DoruGreymon, you will not be able to summon more.
+8. Complete `Yggdrasil's Subject` from Magnamon.
+	- In order to summon Dorugoramon, you must kill 5 DoruGreymon.
+9. Complete `The Real Intentions of Yggdrasil` from Magnamon.
+10. Complete `Execution of New Project Ark` from Magnamon.
+	- This gives you access to the `[Daily] The World is a Mess` quest.
+11. Complete `Royal Base Covered with X-Programs` from Magnamon.
+	- In order to obtain the required Death-X Disks, you must complete the `[Daily] The World is a Mess` quest twice. Each reward box, when scanned, gives 5 Death-X Disks.
+$\color{#ff0000}\textsf{**Warning - The next two quests require unlocking and complete the Royal Base \(Normal\) Dungeon. They are both fully doable in one run.}$
+12. Accept `Facing Yggdrasil` from Magnamon and enter the Royal Base (Normal) dungeon from \<Gatekeeper\> Gallantmon X. Complete by reaching the 3rd room (Yggdrasil's Room) of Royal Base (Normal) and talk to Alphamon.
+13. Accept `Death-Xmon, the Death-bringer` and defeat Death-X-mon. Complete the quest by talking to Gallantmon X outside.
+14. Complete `Realizing the Truth and Reality` from Gallantmon X.
+	- In order to complete the quest, you must acquire 10 Yggdrasil's Records from Royal Base (Normal) or buy from the player market. Upon completion of the quest, you will receive 10 Records as a reward.
+15. Complete the `Strength to Survive` quest from Gallantmon X once.
+	- This quest is repeatable, but is not necessary to complete more than once.
 </details>
 
 ### Acquire proper Clothing
