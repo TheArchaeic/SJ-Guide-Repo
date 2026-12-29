@@ -641,7 +641,7 @@ Here on out, you have several tasks to progress:
 
 <details>
 <summary>Omegamon X Acquisition</summary>
-**Note: As all three classes will need to obtain Omegamon X at some point in their progression (to unlock the F2P U, Omegamon X (Awaken)), OX gets its own dedicated subsection to unlock it rather than being repeated across three different subsections.
+**Note: Due to Omegamon X (Awaken) being a requisite part of the current best decks (Datestamp: 12/28/2026), OX gets its own dedicated subsection to unlock it as all three classes must obtain it at some point.**
 
 **Questline Requirements:**
 - Tamer Lv99
