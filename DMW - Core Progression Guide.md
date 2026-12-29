@@ -721,7 +721,12 @@ Questline Steps:
 15. Complete the `Strength to Survive` quest from Gallantmon X once.
 	- This quest is repeatable, but is not necessary to complete more than once.
 
-Upon completing `Strength to Survive`, you will still need 
+Upon completing `Strength to Survive`, you will still need 42 Warrior Cores and 200 Perfect X-Antibody.
+- Warrior Cores can be obtained from the Omegamon X mob summoned from the Supreme Evolution Summon Card V1, obtained by clearing the Shopping Mall dungeon.
+	- Shopping Mall recommended stats can be viewed under the AA DPS SSS+ section above.
+- Perfect X-Antibody can be acquired by completing `Magnamon's Order` and `Magnamon's Order [S]`. While **fully clearing** Royal Base (Hard) requires higher stats than you have currently, if you've followed this guide perfectly up until this point, completing the two quests should be completely doable.
+	- Completing both `Magnamon's Order` and `Magnamon's Order [S]`, killing the Room 1 bosses and secondary bosses of Room 2 two times each, gives you 15 Perfect X-Antibody.
+	- In total, you need to complete `Magnamon's Order` 14 times and `Magnamon's Order [S]` 13 times for a total of 205 Perfect X-Antibodies.
 
 </details>
 
