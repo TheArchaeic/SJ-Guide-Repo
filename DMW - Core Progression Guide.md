@@ -582,6 +582,10 @@ Acquire your Digivice:
 Here on out, you have several tasks to progress:
 
 ### Acquire your (Free) SSS+
+
+> [!NOTE]
+> The UlforceVeedramon FM NPC at DATS is your go-to resource when crafting evolution items related to SSS+ and above Digimon.
+
 <details>
 <summary>For SK DPS</summary>
 
