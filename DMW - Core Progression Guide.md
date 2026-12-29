@@ -552,8 +552,6 @@ Acquire your Digivice:
 
 	</details>
 
-
-
 - Farm [Boundaries of Yin and Yang](https://wiki.digitalmasters.world/wiki/index.php/Boundaries_of_Yin_and_Yang)/[Boundaries of Yin and Yang SSS](https://wiki.digitalmasters.world/wiki/index.php/Boundaries_of_Yin_and_Yang_(SSS)) (FDG/FDGSSS)
 	- **Recommended Attribute:** Data (Xuanwumon)/Vaccine (Zhuqiaomon)/Virus (Baihumon/Qinglongmon)
 	- **Recommended Gear:** Radiant Four Holy Beast Lv.5 Gear + Royal : X-Knight Bracelet/Underworld Gear Set
@@ -661,8 +659,8 @@ Here on out, you have several tasks to progress:
  	- **Recommended Digivice:** D-Ark v5
 	- **Recommended Clothes:** Any
  	- **Recommended Deck:** 'Brick Wall/Aegis of the Divide'
-- Lucemon Satan Mode (Shin) requires the Dark Data item, obtained by completing a quest from Culumon which requires you to kill the boss of Mysterious Underground [TA], as well as 6 Sin items.
-	- Mysterious Underground [TA] is accessible at the GulusGammamon NPC in D-Terminal. Just like GreenZone (EX), it is a "tank check" dungeon.
+- Lucemon Satan Mode (Shin) requires the Dark Data item, obtained by completing a quest from Culumon which requires you to kill the boss of Lucemon's Sealing Grounds as well as 6 Sin items.
+	- Lucemon's Sealing Grounds is accessible at the GulusGammamon NPC in D-Terminal. Just like GreenZone (EX), it is a "tank check" dungeon.
 		- **Required Digimon:** CosmicSusanoomon
 		- **Recommended Gear:** Fanglongmon's Ultimate Ancient Gear [Journey] + Royal : X-Knight Bracelet/Underworld Bracelet
  		- **Recommended Digivice:** D-Ark v5
