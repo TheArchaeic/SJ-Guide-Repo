@@ -578,14 +578,14 @@ Here on out, you have several tasks to progress:
 <details>
 <summary>For SK DPS</summary>
 
-- **Recommended order: Susanoomon Shin -> Fanglongmon Shin -> Omegamon Alter-B**
+- **Recommended order: Susanoomon Shin -> Fanglongmon Shin -> Omegamon Alter-B -> Omegamon X**
 - While it is possible to go for Omegamon Alter-B first, the vast majority of random parties look for SSS+ DPS, rather than SSS DPS. Susanoomon Shin and Fanglongmon Shin are also technically the most accessible as they only require Shopping Mall, which is a solo dungeon.
 - Susanoomon Shin guide [here](https://wiki.digitalmasters.world/wiki/index.php/Advanced_Spirit_System). Keep in mind, you will also need base [Susanoomon](https://wiki.digitalmasters.world/wiki/index.php/Guide:Susanoomon) as well.
 	- Susanoomon Shin requires 42 Cosmic Souls, which drop from the Susanoomon (Shin) enemy summoned from Supreme Evolution Summon V1 Cards.
 		- Shopping Mall dungeon gives 6, requiring a total of 7 successful runs.
   	- You will also need 2 Spirit of the Solar and 2 Spirit of the Lunar.
-  		- Spirit of the Solar can be acquired by sacrificing Solar-MagnaGarurumon at the Susanoomon (Shin) NPC in DATS. In order to acquire Solar-MagnaGarurumon, you must sacrifice one of the H and B versions of the Spirits of Light, Thunder, Darkness, Water, and Steel at the Susanoomon (Shin) NPC at DATS>.
-  		- Spirit of the Lunar can be acquired by sacrificing Lunar-KaiserGreymon at the Susanoomon (Shin) NPC in DATS. In order to acquire Lunar-KaiserGreymon, you must sacrifice one of the H and B versions of the Spirits of Fire, Wind, Ice, Wood, and Earth at the Susanoomon (Shin) NPC at DATS>.
+  		- Spirit of the Solar can be acquired by sacrificing Solar-MagnaGarurumon at the Susanoomon (Shin) NPC in DATS. In order to acquire Solar-MagnaGarurumon, you must sacrifice one of the H and B versions of the Spirits of Light, Thunder, Darkness, Water, and Steel at the Susanoomon (Shin) NPC at DATS.
+  		- Spirit of the Lunar can be acquired by sacrificing Lunar-KaiserGreymon at the Susanoomon (Shin) NPC in DATS. In order to acquire Lunar-KaiserGreymon, you must sacrifice one of the H and B versions of the Spirits of Fire, Wind, Ice, Wood, and Earth at the Susanoomon (Shin) NPC at DATS.
 - Fanglongmon Shin guide located [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:Fanglongmon_(Shin)). Keep in mind, akin to Susanoomon Shin, you will need base Fanglongmon as well.
 	- Fanglongmon Shin requires 35 Dragon Blood, which drops from the Fanglongmon (Shin) enemy summoned from Supreme Evolution Summon V2 Cards.
 		- Shopping Mall dungeon gives 5, requiring a total of 7 successful runs.
@@ -613,7 +613,7 @@ Here on out, you have several tasks to progress:
 <details>
 <summary>For AA DPS</summary>
 
-- **Recommended order: BloomLordmon -> DarknessBagramon/Shoutmon X7**
+- **Recommended order: BloomLordmon -> DarknessBagramon/Shoutmon X7 -> Omegamon X**
 - BloomLordmon (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:BloomLordmon)) requires running the solo dungeon, [Shopping Mall](https://wiki.digitalmasters.world/wiki/index.php/Shopping_Mall), a minimum of 15 successful times as well as leveling and sacrificing 40 Palmon (Original) at the BloomLordmon NPC in DATS. Make note, BloomLordmon can drop up to 3 eggs per successful run.
 - After obtaining BloomLordmon, run the 4-player dungeon [Bagramon's Domain](https://wiki.digitalmasters.world/wiki/index.php/Bagramon%27s_Domain) for DarknessBagramon (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:DarknessBagramon)) as your Virus SSS+ and Shoutmon X7 (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:Shoutmon_X7)) as your Data SSS+. Similar to BloomLordmon, you will need at least 15 successful runs. **You will need a tank.**
 	- For X7, you will need at least 10 copies of each component digimon for X7 (Shoutmon, Greymon (C) and Mailbirdramon) as well as all the digimon required for X5 for the X7 quest itself.
@@ -623,9 +623,9 @@ Here on out, you have several tasks to progress:
 <details>
 <summary>For Tanks</summary>
 
-- **Recommended order: BlackShoutmon X7 -> CosmicSusanoomon (Shin) -> SK SSS+ \[for Deck Purposes] -> AA SSS+ \[for Deck Purposes] -> Lucemon Satan Mode (Shin)**
+- **Recommended order: BlackShoutmon X7 -> CosmicSusanoomon (Shin) -> SK SSS+ \[for Deck Purposes] -> AA SSS+ \[for Deck Purposes] -> Lucemon Satan Mode (Shin) -> Omegamon X**
 - Unlike AA DPS or SK DPS, Tank SSS+ aren't required for later content. While they make content easier/faster, they are not required for actually doing the content.
-	- That said, they do all
+	- That said, they do all have increased damage compared to SSS Tanks, which can be helpful in speeding up runs or clearing tight DPS checks.
 - BlackShoutmon X7 (guide [here](https://wiki.digitalmasters.world/wiki/index.php/Guide:BlackShoutmon_X7)) requires only a single item obtained from GreenZone (EX).
 	- Unlike most other dungeons in the game, this is a single-player Tank only dungeon. You will need to use Shoutmon DX, otherwise you will get one-shot guaranteed.
 	- It is effectively a Tank Skill Check. If you're bad at tanking, this dungeon will teach you to be better.
@@ -637,6 +637,18 @@ Here on out, you have several tasks to progress:
  		- Spirit of the Solar can be acquired by sacrificing Solar-MagnaGarurumon at the Susanoomon (Shin) NPC in DATS. In order to acquire Solar-MagnaGarurumon, you must sacrifice one of the H and B versions of the Spirits of Light, Thunder, Darkness, Water, and Steel at the Susanoomon (Shin) NPC at DATS>.
   		- Spirit of the Lunar can be acquired by sacrificing Lunar-KaiserGreymon at the Susanoomon (Shin) NPC in DATS. In order to acquire Lunar-KaiserGreymon, you must sacrifice one of the H and B versions of the Spirits of Fire, Wind, Ice, Wood, and Earth at the Susanoomon (Shin) NPC at DATS>.
 
+</details>
+
+<details>
+<summary>Omegamon X Acquisition</summary>
+**Note: As all three classes will need to obtain Omegamon X at some point in their progression (to unlock the F2P U, Omegamon X (Awaken)), OX gets its own dedicated subsection to unlock it rather than being repeated across three different subsections.
+
+**Questline Requirements:**
+- Tamer Lv99
+- Agumon (Classic) Lv99 w/ WarGreymon X unlocked.
+
+Questline Steps:
+1. Accept "Royal Knight's Call" from Culumon. Complete by talking to Magnamon in Versandi Terminal
 </details>
 
 ### Acquire proper Clothing
