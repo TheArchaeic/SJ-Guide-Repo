@@ -1042,10 +1042,11 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 > While the acquisition of U rank digimon is listed above further content progression, they are **not** required to meet minimal damage standards until Royal Knight's Dominion [Hard]. However, they are stronger than SSS+ and will speed up runs and lessen damage requirements.  
 > For Tanks, U digimon simply dish out *even more* damage than SSS+ Tank Digimon. This still does not put them on par with DPS digimon in terms of numbers, but they are worth investing in if you'd like to make your DPS' job easier.
 
-<details>
-<summary>**Acquire the F2P U Digimon**</summary>
 
-Omegamon X (Awaken):
+## Acquire the F2P U Digimon
+
+<details>
+<summary><b> [Vaccine] Omegamon X (Awaken)</b></summary
 - To Start the Omegamon X (Awaken) questline, Agumon (Classic) and Gabumon must be leveled to **140**.
 	- If you haven't already, accept the `A new friend?` quest from your digivice. Follow the questline to unlock the System World maps. Only the quests on those maps and certain EXP crystals will give digimon at lv120 or above exp.
 - Once both Agumon (Classic) and Gabumon have been leveled to 140, take each to Culumon and complete the `Awakened Power [Courage]` and `Awakened Power [Friendship]` quests respectively. After these quests are completed follow along the questline:
@@ -1079,6 +1080,8 @@ Omegamon X (Awaken):
 	- 1 Data Fragment [Jesmon]
 	- 1 Data Fragment [Gankoomon]
 </details>
+
+## Content Progression
 
 - [Void Space](https://wiki.digitalmasters.world/wiki/index.php/Void_Space_Dungeon)
 	- **Recommended Attribute:** Any
