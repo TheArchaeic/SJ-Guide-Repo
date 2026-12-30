@@ -1047,12 +1047,13 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 
 <details>
 <summary><b> [Vaccine] Omegamon X (Awaken)</b></summary>
-  
+<br>
+
 - To Start the Omegamon X (Awaken) questline, Agumon (Classic) and Gabumon must be leveled to **140**.
 	- If you haven't already, accept the `A new friend?` quest from your digivice. Follow the questline to unlock the System World maps. Only the quests on those maps and certain EXP crystals will give digimon at lv120 or above exp.
 - Once both Agumon (Classic) and Gabumon have been leveled to 140, take each to Culumon and complete the `Awakened Power [Courage]` and `Awakened Power [Friendship]` quests respectively. After these quests are completed follow along the questline:
 	- `Legendary Knight` -> `Tales of a Knight I` -> `Tales of a Knight II` -> `Tracks` -> `Mysterious Digimon` -> `Friend or Foe?` -> `Knight in Red` -> `The truth` -> `Infinite Danger`
-	- In order to complete `Infinite Danger`. you must acquire a Death-X-mon's Core which can be obtained by completing one of the three Death-X-mon Sealing Ground dungeons accessible at the GulusGammamon NPC in DATS.
+	- In order to complete `Infinite Danger`. you must acquire a DeathXmon's Core which can be obtained by completing one of the three Death-X-mon Sealing Ground dungeons accessible at the GulusGammamon NPC in DATS.
 		- **Required Digimon:** Omegamon X
 		- **Recommended Gear:** Ring of the Marine Dragon + Necklace of the Wooden Puppet + Earring of the Metallic Beast + Bracelet of the Cruel Clown + Complete Tamer's Goggles + KeyRing Lv.9
 		- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
@@ -1065,7 +1066,7 @@ As you are officially in Spiral content, you should ensure (if you haven't alrea
 		- **Recommended Digivice:** Advanced True Digivice [SK]/Uncontrollable Rage D-Ark [AA]/ChromeDigizoid D-Ark [Tank]
 		- **Recommended Clothes:** NightSky Clothing Set [SK]/Vajramon's Warrior Clothing [AA]/Digital Hazard Clothing Set [Tank]
 		- **Recommended Deck:** 'Royal Knights X/Demon Lord X' [SK]/'Power of Darkness/Strong Bonds/Order of the Crimson Nexus' [AA]/'TSB: Abyss/Dragon Scale' [TA]
-	- `[Weekly] Royal Challenge` requires 1 Death-X-mon's Core. Upon completion, you are rewarded with 1 Omegamon's True Core
+	- `[Weekly] Royal Challenge` requires 1 DeathXmon's Core. Upon completion, you are rewarded with 1 Omegamon's True Core
 	- `Data of the Royal Knights` is a prerequisite quest to unlock four more quests that correspond with the following Digimon: Alphamon, Ouryumon, Jesmon and Gankoomon.
 		- In order to complete `Data of the Royal Knights [Alphamon]`, you must bring a Lv130 Dorumon[Raptordramon] to Omegamon with Alphamon Ouryuken unlocked. You will receive Data Fragment [Alphamon].
 		- In order to complete `Data of the Royal Knights [Ouryumon]`, you must bring a Lv130 Ryudamon to Omegamon with Alphamon Ouryuken unlocked. You will receive Data Fragment [Ouryumon].
